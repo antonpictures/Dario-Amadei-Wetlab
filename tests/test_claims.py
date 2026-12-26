@@ -78,6 +78,34 @@ class TestValidation(unittest.TestCase):
             self.assertTrue(claim.get("as_of"), claim["id"])
             self.assertTrue(claim.get("recheck_by"), claim["id"])
 
+    def test_mutual_contradiction_requires_reverse_edge(self):
+        def claim(cid, grade, status, contradicts=None):
+            row = {
+                "id": cid, "track": "E", "claim": "A test claim that is long enough.",
+                "grade": grade, "status": status, "sources": ["lu2020"],
+                "date_added": "2026-12-26", "falsifier": "A contrary result",
+                "notes": "", "as_of": "2026-12-26", "recheck_by": "2027-01-31",
+            }
+            if contradicts:
+                row["contradicts"] = contradicts
+            return row
+
+        one_sided = [claim("CLM-A", "B", "verified", ["CLM-B"]), claim("CLM-B", "B", "verified")]
+        errors = validate_claims(one_sided, self.bib_keys)
+        self.assertTrue(any("requires reverse edge" in e for e in errors))
+
+        directed_refutation = [
+            claim("CLM-F", "F", "refuted", ["CLM-B"]),
+            claim("CLM-B", "B", "verified"),
+        ]
+        self.assertEqual(validate_claims(directed_refutation, self.bib_keys), [])
+
+        reciprocal = [
+            claim("CLM-A", "B", "verified", ["CLM-B"]),
+            claim("CLM-B", "B", "verified", ["CLM-A"]),
+        ]
+        self.assertEqual(validate_claims(reciprocal, self.bib_keys), [])
+
     def test_registry_claims_have_verification_timestamp(self):
         from scripts.check_claims import load_jsonl
 

@@ -146,6 +146,22 @@ def validate_claims(claims: list[dict], bib_keys: set[str]) -> list[str]:
     for label, target in contradiction_refs:
         if target not in seen_ids:
             errors.append(f"{label}: contradicts unknown claim {target}")
+    # Edge semantics: a grade-F/refuted claim points one-way to the claim that
+    # refutes it (directed refutation). Two non-F claims in conflict must name
+    # each other, so merges cannot silently drop the reverse edge.
+    grade_by_id = {row.get("id"): row.get("grade") for row in claims}
+    graph: dict[str, set[str]] = {}
+    for label, target in contradiction_refs:
+        graph.setdefault(label, set()).add(target)
+    for label, targets in graph.items():
+        for target in targets:
+            if target not in grade_by_id:
+                continue
+            if grade_by_id.get(label) != "F" and grade_by_id.get(target) != "F":
+                if label not in graph.get(target, set()):
+                    errors.append(
+                        f"{label}: mutual contradiction with {target} requires reverse edge {target} -> {label}"
+                    )
     return errors
 
 

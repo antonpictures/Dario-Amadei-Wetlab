@@ -23,9 +23,13 @@ object per line; each claim is **atomic** (one testable proposition).
 **Regulatory/trial claims:** all Track E claims and any claim citing a
 `ctgov*` registry source must carry `as_of` and `recheck_by`.
 `recheck_by` is a maintenance trigger, not part of the evidence grade.
-Use `contradicts` for explicit status conflicts (for example, a terminated
-registry entry paired with an abstract describing the trial as ongoing);
-a refuted claim can point to the claim that refutes it.
+`contradicts` is directed: a **grade-F / refuted** claim points one-way to
+the claim that refutes it (for example, a false promotional claim → the FDA
+finding). When **both** endpoints are non-F, a contradiction must be
+**bidirectional**; the validator requires the reverse edge so silent one-sided
+conflicts cannot survive a merge. A paired status conflict (for example, a
+terminated registry entry paired with an abstract describing the trial as
+ongoing) should be linked from both claims.
 
 `data/misconduct_cases.jsonl` uses the same source-key convention and adds
 `name`, `institution`, `role`, `category`, `finding`, `adjudicator`, `date`.

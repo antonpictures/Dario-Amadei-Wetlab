@@ -342,7 +342,8 @@ The Anktiva dossier now carries explicit verification metadata in
 - **Explicit contradiction pairs:** CLM-116 ↔ CLM-117 (registry says
   terminated, abstract says ongoing); refuted promotional claims point to the
   claims or regulators that refute them (CLM-125 → CLM-121, CLM-126 → CLM-108,
-  CLM-127 → CLM-121).
+  CLM-127 → CLM-121). The validator allows one-way directed refutation only
+  from grade-F claims; two non-F claims in conflict must name each other.
 
 **Source-cluster concentration (Anktiva claims, n=21):** the most-cited
 artifacts are the FDA warning letter (8 claims), the KSA label/HCP page (5),
@@ -356,7 +357,11 @@ for the 2023 CRL. **Limitation:** the KSA SmPC quotations are taken from the
 manufacturer's KSA HCP page (which reproduces the approved SmPC), not from a
 separately retrieved SFDA PDF. Single-source claims (CLM-112–114, 117, 120,
 121, 124, 127) are flagged by this audit and should be rechecked first if a
-source changes.
+source changes. **Sponsor-only set:** CLM-111–115 and CLM-117 rely entirely on
+sponsor or sponsor-linked materials (company releases/10-K, KSA HCP page,
+company-funded abstracts); they are the first candidates for independent
+corroboration at the 2027-03-26 recheck. `scripts/report.py` now prints this
+source-tier audit and flags sponsor-only claims at a glance.
 
 ---
 
