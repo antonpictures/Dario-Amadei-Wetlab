@@ -1,7 +1,9 @@
 date,track,event,sources
 1955-04-12,C,Salk inactivated polio vaccine licensed in the US; produced in monkey kidney cell cultures later found to harbor SV40,iom2004;cdc2024
-1960-01-01,C,Sweet and Hilleman discover SV40 in rhesus monkey kidney tissues,iom2004
-1961-01-01,C,Eddy et al. show SV40 produces tumors in hamsters; US requires SV40 testing for new polio vaccine lots but does not recall existing lots,iom2004;cdc2024
+1960-01-02,C,Bernice Eddy and Sweet & Hilleman discover SV40 in rhesus monkey kidney cultures,iom2004
+1961-01-01,A,Hayflick and Moorhead report the finite replicative lifespan of normal human diploid cells (Hayflick limit),hayflick1961
+1962-01-01,A,Hayflick develops WI-38 human fetal lung cell strain later used for vaccine production and aging research,leonardhayflickResearch
+1961-01-02,C,Eddy et al. show SV40 produces tumors in hamsters; US requires SV40 testing for new polio vaccine lots but does not recall existing lots,iom2004;cdc2024
 1963-01-01,C,Potentially contaminated IPV lots may remain in use until early 1963,iom2004
 1998-01-28,C,JAMA publishes >30-year follow-up finding no significantly elevated cancer rates in recipients of SV40-contaminated polio vaccine,jama1998
 2004-01-01,C,IOM Immunization Safety Review concludes evidence inadequate to determine whether contaminated polio vaccine caused cancer,iom2004

@@ -23,7 +23,7 @@ analysis, and honest uncertainty** — not secrecy.
 | Track | Question | Starting point |
 | --- | --- | --- |
 | **A — Epigenetic reprogramming** | Can aged cells be reset to a youthful state without losing identity or causing cancer? | [Aging reprogramming landscape](docs/notes/2026-12-26-aging-reprogramming-landscape.md) |
-| **B — Targeted viral delivery** | How do AAV / lentiviral / polyomavirus-derived vectors reach specific organs, and what are the risks? | [Viral delivery vectors](docs/notes/2026-12-26-viral-vectors.md) |
+| **B — Targeted viral delivery** | How do AAV / lentiviral / polyomavirus-derived vectors reach specific organs, and what are the risks? | [Viral delivery vectors](docs/notes/2026-12-26-viral-vectors.md) · [Hayflick, SV40 & OSK delivery](docs/notes/2026-12-26-hayflick-sv40-and-osk-delivery.md) |
 | **C — Contamination & safety** | What pharmaceutical contamination is documented, what is disputed, and what is false? | [SV40 & pharma safety](docs/notes/2026-12-26-sv40-and-pharma-safety.md) |
 | **D — Research integrity** | Which "scientists" and findings have been exposed by formal investigations, retractions, or credential fraud? | [Research Integrity Register](docs/notes/2026-12-26-research-integrity-register.md) |
 
@@ -104,8 +104,8 @@ tests/
 ## Quick start
 
 ```sh
-git clone https://github.com/<owner>/dario-amadeis-wetlab.git
-cd dario-amadeis-wetlab
+git clone https://github.com/<owner>/Dario-Amadei-Wetlab.git
+cd Dario-Amadei-Wetlab
 python3 scripts/check_claims.py
 python3 scripts/report.py
 python3 -m unittest discover -s tests -v
