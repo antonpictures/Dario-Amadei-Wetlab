@@ -32,7 +32,7 @@ have been adjudicated as fabricated, which credentials are fake, and which
 | INT-001 | **Ariel Fernandez** | Rice University (former) | ORI: fabricated 6 chemical syntheses, blots, microscopy and assay data across 12 papers, 4 manuscripts, 1 presentation, 3 grant applications; 15-year debarment | A |
 | INT-002 | **Daniel Andrade** | Univ. of Oklahoma Health Sciences Center (former) | ORI: relabeled cell-line exosome data as patient-organoid data; spliced blots; misrepresented TEM image in 2 NIH grant apps | A |
 | INT-003 | **Chen-Yeh ("George") Ke** | Mount Sinai (former postdoc) | ORI: falsified Western blot and microscopy images in an unpublished manuscript and 2 federal grant progress reports | A |
-| INT-004 | **Ryan Evanoff** | Washington State Univ. (former) | ORI: fabricated/falsified DNA sequencing data in NIH-funded research; 3-year debarment (secondary report; upgrade on primary) | B |
+| INT-004 | **Ryan Evanoff** | Washington State Univ. (former) | ORI: fabricated/falsified DNA sequencing data in NIH-funded research; 3-year debarment | A |
 | INT-005 | **Eliezer Masliah** | NIA / NIH (former Division of Neuroscience director) | NIH misconduct finding (Sept 2024) for figure-panel reuse/relabeling; 32 retractions by Nov 2026 — directly relevant to Alzheimer's/aging literature | A |
 | INT-006 | **Kevin Ng** | Francis Crick Institute (former) | Crick: sole responsibility for falsification/fabrication in PMID 37046094 and *Sci Transl Med* 2022 (PMID 35895836); admitted | A |
 | INT-007 | **Yukihiro Hiramatsu** | Osaka University (former) | Osaka inquiry found data manipulation in 7 papers; ≥4 retractions. Name matched by Retraction Watch, not named in university notice | B |
@@ -101,6 +101,34 @@ claims or methods, with **no adjudicated finding of fabrication or fraud**:
   evidence (including CANTOS interpretation) and explicitly states it "makes no
   allegation of deliberate misconduct." Track as a correction request.
   ([zenodo2026hallmarks](../../data/sources.bib))
+
+## Monthly sweep — 2026-12-26
+
+Sources checked: ORI Case Summaries index, Federal Register "Findings of
+Research Misconduct" (2025–2026), Retraction Watch (Nov–Dec 2026). Result:
+**8 new cases added** (INT-019–INT-026), **1 upgraded from B to A**
+(INT-004 Evanoff, primary ORI summary located). Register now has **26 cases**.
+
+| ID | Name / network | Adjudicator | Finding | Grade |
+| --- | --- | --- | --- | --- |
+| INT-019 | **Gregory Wyant** (MIT/Whitehead, 2018 *Science*) | Joint MIT/Whitehead investigation + *Science* retraction | Solely and fully responsible for problematic ribophagy data; co-authors including Sabatini cleared | A |
+| INT-020 | **Chandra Prakash Prasad** (Lund, former) | Swedish NPOF | Falsified breast-cancer figure + gross negligence; 3 colleagues cleared; appeal pending | B |
+| INT-021 | **Armin Attar** (Shiraz Univ. of Medical Sciences) | *Stem Cell Research & Therapy* retraction | Cardiac stem cell paper: patient counts 70 vs 65, source data unavailable, undisclosed third-party stats; author disagrees | B |
+| INT-022 | **Michela Giorcelli** (UCLA) | *American Economic Review* retraction | 9 "1950s archival" images contained modern digital fonts; author disagrees; other papers under question | B |
+| INT-023 | **Vijayasimha** | 2 *Journal of Hospital Infection* retractions + Elsevier investigations | 137 letters in 2026; AI-generated content suspected; only 2 letters retracted so far | B |
+| INT-024 | **Biomedicine and Pharmacotherapy** network | Elsevier integrity review | 136 retractions in 2026 (71 image, 48 reference concerns) | B |
+| INT-025 | **Environmental Research** authorship-replacement network | Elsevier retraction (2026-09-26) | Original 11 authors replaced by a different 11-person cohort during revision, then affiliations changed again | B |
+| INT-026 | **Liping Zhang** (Baylor, former) | ORI + Federal Register (2025-03-19) | Falsified/fabricated 26 figures across 3 unpublished manuscripts + 4 NIH grant apps; 2-year debarment | A |
+
+**Deliberately NOT added (due process):**
+- A 2025 *Nature* DNA-repair paper with 165 pairs of matching numerical values
+  flagged on PubPeer — *Nature* is investigating; no adjudication yet.
+- **Norman Wang** (University of Pittsburgh / *JAHA*): retraction was **reversed**
+  on 2026-12-04 as part of a court settlement with a public apology. This is a
+  positive-control example of why we require adjudication before listing anyone.
+- Ariel Fernandez's 2026 Federal Register notice was corrected on 2026-02-24
+  for a date typo (December 8, 2024 → December 8, 2025); the finding itself is
+  unchanged.
 
 ## How to find more (active investigation queue)
 
