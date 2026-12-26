@@ -24,6 +24,8 @@ interventions, no vector construction, no dosing protocols.
 
 ## Phase 3 — Track A/B: reprogramming & delivery (Q1–Q2 2027)
 
+- [x] Complete delivery-methods taxonomy and risk matrix
+      ([2026-12-26-delivery-methods-survey.md](notes/2026-12-26-delivery-methods-survey.md))
 - [ ] Systematic review of in-vivo partial reprogramming in normally aged
       mammals (excluding progeroid-only results), with a forest plot of
       lifespan/healthspan endpoints and blinding status
