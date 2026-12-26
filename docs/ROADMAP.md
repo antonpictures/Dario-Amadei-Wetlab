@@ -33,7 +33,7 @@ interventions, no vector construction, no dosing protocols.
 
 ## Phase 4 — Track D: research integrity (ongoing monthly)
 
-- [ ] Monthly ORI + Federal Register + Retraction Watch sweep
+- [x] First monthly ORI + Federal Register + Retraction Watch sweep (2026-12-26; +8 cases, +1 grade upgrade)
 - [ ] Multilingual MEXT / Swedish Board / DFG monitoring (Japanese, Swedish, German)
 - [ ] Build a citation-screening script that flags retracted DOIs in our notes
 - [ ] Publish a quarterly integrity digest under MIT
