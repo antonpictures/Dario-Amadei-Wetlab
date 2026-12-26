@@ -11,6 +11,8 @@ interventions, no vector construction, no dosing protocols.
 - [x] Validation scripts + CI + tests
 - [ ] Reconcile every cited paper against Retraction Watch Database / PubPeer
 - [ ] Fix grade B/C entries by locating primary ORI and institutional documents
+- [x] Quanta 2026 breakthroughs video mining — SpudCell, BTSP, nuclear pore
+      (16 graded claims; 3 overstatement catches; 0 new misconduct cases)
 
 ## Phase 2 — Track C: contamination & transparency (Q1 2027)
 
