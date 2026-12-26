@@ -2,7 +2,7 @@ name: Deploy evidence presenter to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [main, presenter-static-pages-2026-12]
     paths:
       - 'app/presenter/**'
       - '.github/workflows/pages.yml'
