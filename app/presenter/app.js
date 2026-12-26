@@ -53,6 +53,7 @@
     baseExpression: "curious",
     timers: [],
     today: null,
+    mode: "bridge",
   };
 
   const $ = (sel, root = document) => root.querySelector(sel);
@@ -702,10 +703,15 @@
 
   async function selectClaim(id) {
     try {
-      const today = state.today ? `&today=${encodeURIComponent(state.today)}` : "";
-      const res = await fetch(`/api/explain?claim_id=${encodeURIComponent(id)}${today}`);
-      if (!res.ok) throw new Error(`explain ${res.status}`);
-      const data = await res.json();
+      let data;
+      if (state.mode === "static" && window.AmadeiStatic) {
+        data = window.AmadeiStatic.explain(id, state.data);
+      } else {
+        const today = state.today ? `&today=${encodeURIComponent(state.today)}` : "";
+        const res = await fetch(`/api/explain?claim_id=${encodeURIComponent(id)}${today}`);
+        if (!res.ok) throw new Error(`explain ${res.status}`);
+        data = await res.json();
+      }
       presentResponse(data, { speak: true });
     } catch (err) {
       presentError(err);
@@ -716,10 +722,15 @@
     const query = (q || "").trim();
     if (!query) return;
     try {
-      const today = state.today ? `&today=${encodeURIComponent(state.today)}` : "";
-      const res = await fetch(`/api/ask?q=${encodeURIComponent(query)}${today}`);
-      if (!res.ok) throw new Error(`ask ${res.status}`);
-      const data = await res.json();
+      let data;
+      if (state.mode === "static" && window.AmadeiStatic) {
+        data = window.AmadeiStatic.ask(query, state.data);
+      } else {
+        const today = state.today ? `&today=${encodeURIComponent(state.today)}` : "";
+        const res = await fetch(`/api/ask?q=${encodeURIComponent(query)}${today}`);
+        if (!res.ok) throw new Error(`ask ${res.status}`);
+        data = await res.json();
+      }
       presentResponse(data, { speak: true });
     } catch (err) {
       presentError(err);
@@ -727,7 +738,7 @@
   }
 
   function presentError(err) {
-    const msg = `The local ledger bridge did not answer (${err.message || err}). Check that app/presenter/bridge.py is running.`;
+    const msg = `${state.mode === "static" ? "Static ledger" : "Local ledger bridge"} did not answer (${err.message || err}). Check that app/presenter/bridge.py is running or data/ledger.json exists.`;
     state.response = {
       missing_anchor: true,
       spoken_text: msg,
@@ -871,26 +882,54 @@
     renderSuggestionChips();
     bindEvents();
     try {
-      const today = state.today ? `?today=${encodeURIComponent(state.today)}` : "";
-      const [ledgerRes, initialRes] = await Promise.all([
-        fetch(`/api/ledger${today}`),
-        fetch(`/api/explain?claim_id=CLM-116${state.today ? `&today=${encodeURIComponent(state.today)}` : ""}`),
-      ]);
-      if (!ledgerRes.ok || !initialRes.ok) throw new Error("bridge response error");
-      const ledger = await ledgerRes.json();
-      const initial = await initialRes.json();
-      state.data = ledger;
-      state.claims = ledger.claims || [];
+      const todayQuery = state.today ? `?today=${encodeURIComponent(state.today)}` : "";
+      const explainUrl = `/api/explain?claim_id=CLM-116${state.today ? `&today=${encodeURIComponent(state.today)}` : ""}`;
+      const forceStatic = params.get("static") === "1";
+      const forceBridge = params.get("bridge") === "1";
+      const localPage = location.hostname === "127.0.0.1" || location.hostname === "localhost";
+      const tryBridge = forceBridge || (!forceStatic && localPage && (location.port === "8765" || forceBridge));
+      let ledger = null;
+      let initial = null;
+      let mode = "static";
+      if (tryBridge) {
+        try {
+          const [ledgerRes, initialRes] = await Promise.all([
+            fetch(`/api/ledger${todayQuery}`, { cache: "no-store" }),
+            fetch(explainUrl, { cache: "no-store" }),
+          ]);
+          if (!ledgerRes.ok || !initialRes.ok) throw new Error("bridge unavailable");
+          ledger = await ledgerRes.json();
+          initial = await initialRes.json();
+          mode = "bridge";
+        } catch (_bridgeUnavailable) {
+          ledger = null;
+          initial = null;
+        }
+      }
+      if (!ledger) {
+        // Static fallback: works on GitHub Pages / plain `python3 -m http.server`.
+        const raw = await fetch("./data/ledger.json", { cache: "no-store" });
+        if (!raw.ok) throw new Error(`ledger fetch ${raw.status}`);
+        const exported = await raw.json();
+        if (!window.AmadeiStatic) throw new Error("static engine missing");
+        ledger = window.AmadeiStatic.prepare(exported, state.today);
+        initial = window.AmadeiStatic.explain("CLM-116", ledger);
+        mode = "static";
+      }
+      state.mode = mode;
+      const prepared = window.AmadeiStatic ? window.AmadeiStatic.prepare(ledger, state.today) : ledger;
+      state.data = prepared;
+      state.claims = prepared.claims || [];
       state.byId = Object.fromEntries(state.claims.map((c) => [c.id, c]));
-      state.sourceTiers = ledger.source_tiers || {};
-      const meta = ledger.meta || {};
-      $("#metaPill").textContent = `${meta.claims} claims · ${meta.sources} sources · ${meta.overdue_claims} overdue`;
+      state.sourceTiers = prepared.source_tiers || {};
+      const meta = prepared.meta || {};
+      $("#metaPill").textContent = `${meta.claims} claims · ${meta.sources} sources · ${meta.overdue_claims} overdue${mode === "static" ? " · static" : ""}`;
       renderFilters();
       renderSidebar();
       renderGraph();
       presentResponse(initial, { speak: false });
     } catch (err) {
-      $("#metaPill").textContent = "bridge offline";
+      $("#metaPill").textContent = "ledger unavailable";
       presentError(err);
     }
   }

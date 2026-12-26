@@ -132,7 +132,9 @@ python3 app/presenter/bridge.py
 
 See [`app/presenter/README.md`](app/presenter/README.md) for endpoints,
 visual scenes, source-tier badges, staleness warnings and the missing-anchor /
-draft-patch rules.
+draft-patch rules. The page also runs **fully static** from
+`data/ledger.json` (`static-engine.js`) and can be deployed to GitHub Pages via
+`.github/workflows/pages.yml`.
 
 ## Humans needed
 

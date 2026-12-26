@@ -46,6 +46,16 @@ class TestPresenter(unittest.TestCase):
         self.assertEqual(clm116["tier_label"], "REGISTRY + SPONSOR + THIRD_PARTY")
         self.assertEqual(clm116["recheck_by"], "2027-01-31")
 
+    def test_static_presenter_assets_and_paths(self):
+        presenter = ROOT / "app" / "presenter"
+        index = (presenter / "index.html").read_text(encoding="utf-8")
+        self.assertIn('href="./styles.css"', index)
+        self.assertIn('src="./static-engine.js"', index)
+        self.assertIn('src="./app.js"', index)
+        self.assertNotIn('href="/styles.css"', index)
+        self.assertIn("window.AmadeiStatic", (presenter / "static-engine.js").read_text(encoding="utf-8"))
+        self.assertTrue((ROOT / ".github" / "workflows" / "pages.yml").is_file())
+
     def test_bridge_answers_and_refuses_without_mutation(self):
         from app.presenter.bridge import _ask_response, _today
 
