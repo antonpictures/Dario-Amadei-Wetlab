@@ -27,7 +27,7 @@ analysis, and honest uncertainty** — not secrecy.
 | **A — Epigenetic reprogramming** | Can aged cells be reset to a youthful state without losing identity or causing cancer? | [Aging reprogramming landscape](docs/notes/2026-12-26-aging-reprogramming-landscape.md) · [Where is the epigenome backup?](docs/notes/2026-12-26-where-is-the-epigenome-backup.md) · [StarTalk transcript mining](docs/notes/2026-12-26-startalk-transcript-mining.md) · [AI-longevity video mining](docs/notes/2026-12-26-ai-longevity-video-mining.md) · [Quanta biology video mining](docs/notes/2026-12-26-quanta-biology-video-mining.md) |
 | **B — Targeted viral delivery** | How do AAV / lentiviral / polyomavirus-derived vectors reach specific organs, and what are the risks? | [Viral delivery vectors](docs/notes/2026-12-26-viral-vectors.md) · [Hayflick, SV40 & OSK delivery](docs/notes/2026-12-26-hayflick-sv40-and-osk-delivery.md) · [Complete delivery-methods survey](docs/notes/2026-12-26-delivery-methods-survey.md) · [SV40 DTS, SV40 vectors & BBC nuggets](docs/notes/2026-12-26-sv40-delivery-and-bbc-nuggets.md) |
 | **C — Contamination & safety** | What pharmaceutical contamination, promotion, and safety claims are documented, disputed, or false? | [SV40 & pharma safety](docs/notes/2026-12-26-sv40-and-pharma-safety.md) · [Lanmaoa & unexplained toxins](docs/notes/2026-12-26-lanmaoa-and-unexplained-perception.md) · [Anktiva: promotion & safety](docs/notes/2026-12-26-anktiva-regulatory-divergence.md) |
-| **D — Research integrity** | Which "scientists" and findings have been exposed by formal investigations, retractions, or credential fraud? | [Research Integrity Register](docs/notes/2026-12-26-research-integrity-register.md) |
+| **D — Research integrity** | Which "scientists" and findings have been exposed by formal investigations, retractions, credential fraud, or flagged by AI literature audits? | [Research Integrity Register](docs/notes/2026-12-26-research-integrity-register.md) · [AI audit of the literature](docs/notes/2026-12-26-ai-audit-of-scientific-literature.md) |
 | **E — Translational & regulatory evidence** | When trials, surrogate endpoints, and approvals diverge from the evidence — and what does promotion claim? | [Anktiva: Saudi lung approval vs US bladder-only](docs/notes/2026-12-26-anktiva-regulatory-divergence.md) · [Reviewer diff-brief](docs/notes/2026-12-26-anktiva-reviewer-diff-brief.md) · [CellGemma virtual-cell video mining](docs/notes/2026-12-26-cellgemma-virtual-cell-video-mining.md) |
 
 ### Why SV40 sits at the intersection of A and C
@@ -61,7 +61,7 @@ Every claim in the ledger is graded against the
 
 ### Research integrity / fake scientists
 
-Track D maintains a structured register of **18 documented cases** — ORI and
+Track D maintains a structured register of **26 documented cases** — ORI and
 Federal Register findings, institutional misconduct determinations, credential
 fraud, and paper-mill networks — plus an explicit "overstatement, not
 misconduct" section. Headline entries include Ariel Fernandez (15-year ORI
