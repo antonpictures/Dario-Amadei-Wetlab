@@ -21,6 +21,10 @@ interventions, no vector construction, no dosing protocols.
       status, FDA warning letter (2026-12-26; 21 graded claims incl. 3
       refuted promotional claims; 0 new misconduct cases; drift metadata +
       contradiction pair)
+- [x] CellGemma virtual-cell video mining — preprint/in-vitro proof of
+      concept, benchmark baseline, Arc challenge, Isomorphic timeline
+      (2026-12-26; 12 graded claims; all non-clinical Track E; no new
+      misconduct cases)
 
 ## Phase 2 — Track C: contamination & transparency (Q1 2027)
 
