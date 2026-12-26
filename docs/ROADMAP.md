@@ -13,6 +13,9 @@ interventions, no vector construction, no dosing protocols.
 - [ ] Fix grade B/C entries by locating primary ORI and institutional documents
 - [x] Quanta 2026 breakthroughs video mining — SpudCell, BTSP, nuclear pore
       (16 graded claims; 3 overstatement catches; 0 new misconduct cases)
+- [x] Lead sheet: *Lanmaoa asiatica* Lilliputian hallucinations and
+      unexplained toxin/perception syndromes (2026-12-26; 23 graded claims;
+      0 new misconduct cases; PNG "three cultures" claim downgraded)
 
 ## Phase 2 — Track C: contamination & transparency (Q1 2027)
 
