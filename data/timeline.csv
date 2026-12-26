@@ -1,0 +1,32 @@
+date,track,event,sources
+1955-04-12,C,Salk inactivated polio vaccine licensed in the US; produced in monkey kidney cell cultures later found to harbor SV40,iom2004;cdc2024
+1960-01-01,C,Sweet and Hilleman discover SV40 in rhesus monkey kidney tissues,iom2004
+1961-01-01,C,Eddy et al. show SV40 produces tumors in hamsters; US requires SV40 testing for new polio vaccine lots but does not recall existing lots,iom2004;cdc2024
+1963-01-01,C,Potentially contaminated IPV lots may remain in use until early 1963,iom2004
+1998-01-28,C,JAMA publishes >30-year follow-up finding no significantly elevated cancer rates in recipients of SV40-contaminated polio vaccine,jama1998
+2004-01-01,C,IOM Immunization Safety Review concludes evidence inadequate to determine whether contaminated polio vaccine caused cancer,iom2004
+2006-07-01,A,Takahashi and Yamanaka report generation of induced pluripotent stem cells from adult fibroblasts with OSKM,takahashi2006
+2016-12-15,A,Ocampo et al. report in vivo partial reprogramming extends median lifespan 33% and maximum 18% in LAKI progeria mice,ocampo2016
+2020-12-02,A,Lu et al. report AAV-OSK restores youthful methylation and vision in mouse glaucoma and aging models,lu2020
+2023-12-14,C,FDA responds to Florida Surgeon General on mRNA COVID-19 vaccines: no SV40 proteins encoded or present,fda2023
+2025-02-06,D,Osaka University publishes misconduct inquiry report leading to multiple retractions,osaka2025;rw2025osaka
+2025-05-14,D,Elsevier retracts ~60 papers linked to nonexistent Caucasus companies,rw2025caucasus
+2025-09-19,D,Iraqi ministerial order dismisses physicist Oday Al-Owaedi over publishing scam,rw2026alowaedi
+2025-11-06,D,Chiba University finds image falsification by Maihulan Maimaiti,chiba2025
+2025-11-18,D,Jiangsu University of Science and Technology dismisses 'Chief Scientist' Guo and reports to police; criminal detention follows,ylu2026warning
+2026-01-27,A,MIT Technology Review reports FDA clearance of Life Biosciences ER-100 for first human rejuvenation trial,regalado2026jan
+2026-01-28,A,Life Biosciences announces FDA IND clearance for ER-100 (NCT07290244),lifeBio2026ind;natBiotech2026
+2026-02-06,D,ORI announces first 2026 misconduct finding against Daniel Andrade,oriAndrade2026;fr2026andrade
+2026-03-10,D,ORI publishes misconduct finding against Chen-Yeh Ke,oriKe2026
+2026-05-05,D,Federal Register publishes ORI findings and 15-year debarment of Ariel Fernandez,fr2026fernandez;oriFernandez2026
+2026-06-09,A,First patient dosed in ER-100 Phase 1 trial,lifeBio2026firstdose
+2026-06-09,A,MIT Technology Review reports Sinclair's confidential oral SL-100 cocktail and XPrize plans,regalado2026jun
+2026-06-01,D,JAMA Oncology and JAMA Pediatrics retract letters by Zhihao Lei over false Ph.D. credentials,rw2026lei
+2026-09-06,C,Speicher et al. publish residual plasmid DNA and SV40 promoter-enhancer quantification in modRNA vaccines,speicher2025
+2026-09-25,D,Nature publishes investigation into sham scientific societies misleading prominent researchers,nature2026shamSocieties
+2026-09-29,D,NIMS publishes misconduct finding on 7 fabricated/falsified papers,nims2026
+2026-10-01,A,ARDD conference presentation of unpublished SL-100 LAKI mouse pilot; conflicting lifespan statistics reported,ardd2026petty;nrb2026sl100
+2026-10-08,A,Life Biosciences reports Day 56 interim data from 3 ER-100 participants and DSMB dose-escalation recommendation,lifeBio2026interim
+2026-11-17,D,Retraction Watch reports Eliezer Masliah has passed 30 retractions following NIH misconduct finding,bmj2026masliah;rw2026masliah
+2026-12-13,C,Achs et al. publish orthogonal analysis finding residual DNA below approved limits in 15 vaccine batches,achs2025
+2026-12-26,A,Dario Amadei's Wetlab repository initialized under MIT license,

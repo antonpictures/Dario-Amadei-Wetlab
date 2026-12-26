@@ -1,0 +1,137 @@
+# Dario Amadei's Wetlab
+
+An **open-source, MIT-licensed** research project studying (1) biological age
+reversal via partial epigenetic reprogramming and targeted viral delivery, and
+(2) evidence-based investigation of pharmaceutical contamination, manufacturing
+failures, and public-health safety claims.
+
+The premise is simple: the most consequential biology of this decade is being
+built behind closed doors and paywalls. We believe the competitive advantage in
+longevity research should be **open methods, primary sources, reproducible
+analysis, and honest uncertainty** — not secrecy.
+
+> **What this repo is:** a structured, machine-readable evidence base plus
+> literature reviews, claim grading, and open verification tooling.
+> **What this repo is not:** a clinic, a drug manufacturer, a source of human
+> dosing instructions, or a vehicle for unproven accusations. See
+> [Research Charter](docs/RESEARCH_CHARTER.md).
+
+---
+
+## Research tracks
+
+| Track | Question | Starting point |
+| --- | --- | --- |
+| **A — Epigenetic reprogramming** | Can aged cells be reset to a youthful state without losing identity or causing cancer? | [Aging reprogramming landscape](docs/notes/2026-12-26-aging-reprogramming-landscape.md) |
+| **B — Targeted viral delivery** | How do AAV / lentiviral / polyomavirus-derived vectors reach specific organs, and what are the risks? | [Viral delivery vectors](docs/notes/2026-12-26-viral-vectors.md) |
+| **C — Contamination & safety** | What pharmaceutical contamination is documented, what is disputed, and what is false? | [SV40 & pharma safety](docs/notes/2026-12-26-sv40-and-pharma-safety.md) |
+| **D — Research integrity** | Which "scientists" and findings have been exposed by formal investigations, retractions, or credential fraud? | [Research Integrity Register](docs/notes/2026-12-26-research-integrity-register.md) |
+
+### Why SV40 sits at the intersection of A and C
+
+SV40 is both a **real tool of molecular biology** (its promoter/enhancer and
+origin of replication are workhorse elements in gene-therapy and mRNA
+production plasmids) and the subject of a **documented historical vaccine
+contamination** (1955–1963 polio vaccine). That dual role is why it is a
+recurring flashpoint. Our position is to follow the primary literature:
+
+- **Established:** 10–30% of US polio vaccine doses in 1955–1963 were
+  contaminated with live SV40 from monkey kidney cell cultures; ~98 million
+  people were vaccinated, with an estimated 10–30 million exposed
+  ([IOM Immunization Safety Review](https://www.ncbi.nlm.nih.gov/books/NBK221118/),
+  [CDC](https://www.cdc.gov/vaccine-safety/historical-concerns/)). Existing
+  lots were not recalled; mandatory screening began in 1961.
+- **Established:** some commercial mRNA COVID-19 vaccine batches contain
+  residual plasmid DNA including SV40 promoter/enhancer sequences, and
+  analytical methods disagree on quantity and risk
+  ([Speicher et al., 2025, *Autoimmunity*](https://doi.org/10.1080/08916934.2025.2551517),
+  [Achs et al., 2025, *npj Vaccines*](https://doi.org/10.1038/s41541-025-01304-9),
+  [FDA response](https://www.fda.gov/media/174875/download)).
+- **Not established / contradicted:** that current vaccines contain
+  replication-competent SV40 virus, encode SV40 proteins, or are proven to
+  cause cancer. This distinction matters; conflating a 100–300 bp
+  *regulatory DNA element* with an oncogenic *virus* is the most common error
+  in the material circulating online.
+
+Every claim in the ledger is graded against the
+[Evidence Rubric](docs/EVIDENCE_RUBRIC.md), not against its popularity.
+
+### Research integrity / fake scientists
+
+Track D maintains a structured register of **18 documented cases** — ORI and
+Federal Register findings, institutional misconduct determinations, credential
+fraud, and paper-mill networks — plus an explicit "overstatement, not
+misconduct" section. Headline entries include Ariel Fernandez (15-year ORI
+debarment), Daniel Andrade, Chen-Yeh Ke, Eliezer Masliah (32 retractions,
+former NIA neuroscience division director), Kevin Ng (Crick), Maihulan
+Maimaiti (Chiba), Guo 郭某 (fabricated credentials, dismissed and detained in
+China), Zhihao Lei (false Cornell Ph.D. in journal letters), and Oday
+Al-Owaedi (Iraqi publishing scam).
+
+**Standing rule:** only cases with a named public adjudicator or retraction
+notice enter the register. Suspicions stay in the investigation queue; victims
+of impersonation are never listed as perpetrators. See
+[the full register](docs/notes/2026-12-26-research-integrity-register.md) and
+`data/misconduct_cases.jsonl`.
+
+---
+
+## Repository layout
+
+```
+docs/
+  RESEARCH_CHARTER.md      mission, boundaries, conflict-of-interest policy
+  EVIDENCE_RUBRIC.md       A–F grading, source hierarchy, replication states
+  METHODS.md               how to add a claim, verify a source, run a review
+  ROADMAP.md               tracks and next experiments (in silico / literature)
+  notes/                   dated research briefs with inline citations
+  claims/README.md         how to read and contribute to the claim ledger
+data/
+  claims.jsonl             structured claim ledger (machine-readable)
+  misconduct_cases.jsonl   documented research-integrity / fraud register
+  sources.bib              BibTeX bibliography of primary sources (48 entries)
+  timeline.csv             dated events with source keys
+scripts/
+  check_claims.py          schema + integrity validation of the ledger
+  report.py                summary report by grade, track, and status
+tests/
+  test_claims.py           unit tests for ledger validation
+.github/
+  ISSUE_TEMPLATE/          evidence submission and claim verification templates
+  workflows/ci.yml         validates ledger and bibliography on every PR
+```
+
+## Quick start
+
+```sh
+git clone https://github.com/<owner>/dario-amadeis-wetlab.git
+cd dario-amadeis-wetlab
+python3 scripts/check_claims.py
+python3 scripts/report.py
+python3 -m unittest discover -s tests -v
+```
+
+No third-party dependencies: Python 3.9+ standard library only.
+
+## Contributing
+
+We welcome primary-source citations, replications, corrections, and
+disagreements — especially from people who think a claim here is graded too
+generously or too harshly. Read [CONTRIBUTING.md](CONTRIBUTING.md) and
+[EVIDENCE_RUBRIC.md](docs/EVIDENCE_RUBRIC.md) first. Every PR that adds a claim
+must cite a primary source and include its evidence grade.
+
+## Safety and legal boundary
+
+This project publishes **analysis, literature synthesis, and open audit
+tooling**. It does **not** publish vector construction recipes, dosing
+regimens, or instructions for administering investigational gene therapies or
+unapproved drug cocktails to humans or animals. Nothing here is medical
+advice. Contamination and misconduct investigations are conducted through
+documented evidence and legitimate regulatory channels, never harassment or
+threats against individuals.
+
+## License
+
+[MIT](LICENSE) — including the data, notes, and scripts. Scientific claims are
+not copyrighted; citations are to the original authors.

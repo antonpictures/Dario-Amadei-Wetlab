@@ -1,0 +1,64 @@
+"""Unit tests for ledger validation."""
+
+import unittest
+from pathlib import Path
+
+from scripts.check_claims import (
+    parse_bib_keys,
+    validate_cases,
+    validate_claims,
+)
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+class TestValidation(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.bib_keys = parse_bib_keys((ROOT / "data" / "sources.bib").read_text(encoding="utf-8"))
+
+    def test_bibtex_keys_parsed(self):
+        self.assertIn("lu2020", self.bib_keys)
+        self.assertIn("oriFernandez2026", self.bib_keys)
+        self.assertGreater(len(self.bib_keys), 30)
+
+    def test_current_ledger_is_clean(self):
+        from scripts.check_claims import load_jsonl
+
+        claims = load_jsonl(ROOT / "data" / "claims.jsonl")
+        cases = load_jsonl(ROOT / "data" / "misconduct_cases.jsonl")
+        self.assertEqual(validate_claims(claims, self.bib_keys), [])
+        self.assertEqual(validate_cases(cases, self.bib_keys), [])
+
+    def test_unknown_source_rejected(self):
+        claim = {
+            "id": "CLM-TEST", "track": "A", "claim": "A test claim that is long enough.",
+            "grade": "A", "status": "verified", "sources": ["nonexistentKey"],
+            "date_added": "2026-12-26", "falsifier": "A contrary result", "notes": "",
+        }
+        errors = validate_claims([claim], self.bib_keys)
+        self.assertTrue(any("unknown source keys" in e for e in errors))
+
+    def test_grade_a_requires_falsifier(self):
+        claim = {
+            "id": "CLM-TEST", "track": "A", "claim": "A test claim that is long enough.",
+            "grade": "A", "status": "verified", "sources": ["lu2020"],
+            "date_added": "2026-12-26", "falsifier": "", "notes": "",
+        }
+        errors = validate_claims([claim], self.bib_keys)
+        self.assertTrue(any("requires a falsifier" in e for e in errors))
+
+    def test_under_investigation_cannot_be_grade_a(self):
+        case = {
+            "id": "INT-TEST", "name": "Test", "institution": "Test U",
+            "role": "Researcher", "category": "fabrication_falsification",
+            "finding": "Something is alleged.", "adjudicator": "None yet",
+            "status": "under_investigation", "grade": "A", "date": "2026-12-26",
+            "sources": ["crick2026"], "notes": "",
+        }
+        errors = validate_cases([case], self.bib_keys)
+        self.assertTrue(any("cannot be grade A" in e for e in errors))
+
+
+if __name__ == "__main__":
+    unittest.main()

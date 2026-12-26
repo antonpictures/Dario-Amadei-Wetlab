@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Dario Amadei's Wetlab"
+message: "If you use the claim ledger or evidence rubric, please cite this repository."
+type: dataset
+license: MIT
+date-released: "2026-12-26"
+authors:
+  - name: "Dario Amadei's Wetlab contributors"
+keywords:
+  - aging reversal
+  - partial epigenetic reprogramming
+  - viral vectors
+  - SV40
+  - residual DNA
+  - research integrity
+  - evidence grading
