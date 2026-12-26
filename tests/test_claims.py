@@ -48,6 +48,14 @@ class TestValidation(unittest.TestCase):
         errors = validate_claims([claim], self.bib_keys)
         self.assertTrue(any("requires a falsifier" in e for e in errors))
 
+    def test_track_e_accepted(self):
+        claim = {
+            "id": "CLM-TEST", "track": "E", "claim": "A regulatory evidence test claim.",
+            "grade": "B", "status": "verified", "sources": ["lu2020"],
+            "date_added": "2026-12-26", "falsifier": "A contrary result", "notes": "",
+        }
+        self.assertEqual(validate_claims([claim], self.bib_keys), [])
+
     def test_under_investigation_cannot_be_grade_a(self):
         case = {
             "id": "INT-TEST", "name": "Test", "institution": "Test U",

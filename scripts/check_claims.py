@@ -13,7 +13,7 @@ import re
 import sys
 from pathlib import Path
 
-TRACKS = {"A", "B", "C", "D"}
+TRACKS = {"A", "B", "C", "D", "E"}
 GRADES = {"A", "B", "C", "D", "F"}
 STATUSES = {"verified", "contested", "preliminary", "unverified", "refuted"}
 CATEGORIES = {

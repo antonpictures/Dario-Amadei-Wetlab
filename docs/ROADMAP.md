@@ -16,6 +16,10 @@ interventions, no vector construction, no dosing protocols.
 - [x] Lead sheet: *Lanmaoa asiatica* Lilliputian hallucinations and
       unexplained toxin/perception syndromes (2026-12-26; 23 graded claims;
       0 new misconduct cases; PNG "three cultures" claim downgraded)
+- [x] Case study: Anktiva (nogapendekin alfa inbakicept) — Saudi conditional
+      NSCLC approval vs US bladder-only label; surrogate endpoint, trial
+      status, FDA warning letter (2026-12-26; 18 graded claims; 0 new
+      misconduct cases)
 
 ## Phase 2 — Track C: contamination & transparency (Q1 2027)
 
@@ -44,6 +48,19 @@ interventions, no vector construction, no dosing protocols.
 - [ ] Multilingual MEXT / Swedish Board / DFG monitoring (Japanese, Swedish, German)
 - [ ] Build a citation-screening script that flags retracted DOIs in our notes
 - [ ] Publish a quarterly integrity digest under MIT
+
+## Phase 5 — Track E: translational & regulatory evidence (Q1 2027)
+
+- [ ] Surrogate-approval ledger: tag accelerated/conditional oncology approvals
+      by jurisdiction and endpoint (lab marker vs response vs PFS vs OS)
+- [ ] Trial-integrity diff check: compare ClinicalTrials.gov status/results
+      against conference abstracts and press releases (first case: QUILT-2.023)
+- [ ] Corpus of FDA OPDP warning/untitled letters compared with approved labels
+- [ ] Quantitative bias analysis / target-trial emulation of the QUILT-3.055
+      ALC responder comparison
+- [ ] Systematic review of IL-15 receptor agonists in solid tumours
+- [ ] Regulatory-divergence tracker for the same active ingredient across
+      FDA, EMA, MHRA, and SFDA (indication, route, evidence basis)
 
 ## Definition of success
 

@@ -29,7 +29,7 @@ def main(root: Path) -> None:
 
     print("=== Dario Amadei's Wetlab — Evidence Summary ===")
     print(f"Claims: {len(claims)} | Integrity cases: {len(cases)} | Sources: {len(bib_keys)}")
-    _bar("Claims by track", Counter(c["track"] for c in claims), ["A", "B", "C", "D"])
+    _bar("Claims by track", Counter(c["track"] for c in claims), ["A", "B", "C", "D", "E"])
     _bar("Claims by grade", Counter(c["grade"] for c in claims), ["A", "B", "C", "D", "F"])
     _bar("Claims by status", Counter(c["status"] for c in claims))
 
