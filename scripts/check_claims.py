@@ -30,6 +30,10 @@ CLAIM_FIELDS = {
     "id", "track", "claim", "grade", "status", "sources",
     "date_added", "falsifier", "notes",
 }
+# Optional provenance / drift-control metadata. as_of records when the claim's
+# sources were last checked; recheck_by is the date by which it should be
+# re-verified; contradicts links to another claim whose assertion conflicts.
+OPTIONAL_CLAIM_FIELDS = {"as_of", "recheck_by", "contradicts"}
 CASE_FIELDS = {
     "id", "name", "institution", "role", "category", "finding",
     "adjudicator", "status", "grade", "date", "sources", "notes",
@@ -71,10 +75,11 @@ def _check_date(value: str, label: str, errors: list[str]) -> None:
 def validate_claims(claims: list[dict], bib_keys: set[str]) -> list[str]:
     errors: list[str] = []
     seen_ids: set[str] = set()
+    contradiction_refs: list[tuple[str, str]] = []
     for row in claims:
         label = row.get("id", "<no id>")
         missing = CLAIM_FIELDS - set(row)
-        extra = set(row) - CLAIM_FIELDS
+        extra = set(row) - (CLAIM_FIELDS | OPTIONAL_CLAIM_FIELDS)
         if missing:
             errors.append(f"{label}: missing fields {sorted(missing)}")
         if extra:
@@ -103,6 +108,44 @@ def validate_claims(claims: list[dict], bib_keys: set[str]) -> list[str]:
             errors.append(f"{label}: grade {row['grade']} requires a falsifier")
         if (row.get("grade") == "F") != (row.get("status") == "refuted"):
             errors.append(f"{label}: grade F and status refuted should agree")
+
+        # Optional provenance and drift-control metadata.
+        as_of = row.get("as_of")
+        recheck_by = row.get("recheck_by")
+        if (as_of is None) != (recheck_by is None):
+            errors.append(f"{label}: as_of and recheck_by must appear together")
+        for field, value in (("as_of", as_of), ("recheck_by", recheck_by)):
+            if value is not None:
+                if not isinstance(value, str):
+                    errors.append(f"{label}: {field} must be a date string")
+                else:
+                    _check_date(value, label, errors)
+        if (
+            isinstance(as_of, str)
+            and isinstance(recheck_by, str)
+            and DATE_RE.match(as_of)
+            and DATE_RE.match(recheck_by)
+        ):
+            try:
+                if dt.date.fromisoformat(recheck_by) < dt.date.fromisoformat(as_of):
+                    errors.append(f"{label}: recheck_by is before as_of")
+            except ValueError:
+                pass
+        contradicts = row.get("contradicts")
+        if contradicts is not None:
+            if not isinstance(contradicts, list) or not contradicts:
+                errors.append(f"{label}: contradicts must be a non-empty list")
+            else:
+                for target in contradicts:
+                    if not isinstance(target, str) or not target:
+                        errors.append(f"{label}: contradicts entries must be claim ids")
+                    elif target == label:
+                        errors.append(f"{label}: claim cannot contradict itself")
+                    else:
+                        contradiction_refs.append((label, target))
+    for label, target in contradiction_refs:
+        if target not in seen_ids:
+            errors.append(f"{label}: contradicts unknown claim {target}")
     return errors
 
 

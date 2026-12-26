@@ -32,6 +32,17 @@ def main(root: Path) -> None:
     _bar("Claims by track", Counter(c["track"] for c in claims), ["A", "B", "C", "D", "E"])
     _bar("Claims by grade", Counter(c["grade"] for c in claims), ["A", "B", "C", "D", "F"])
     _bar("Claims by status", Counter(c["status"] for c in claims))
+    verified = [c for c in claims if c.get("as_of")]
+    links = [(c["id"], target) for c in claims for target in c.get("contradicts", [])]
+    print(
+        f"\nVerification metadata: {len(verified)} claims with as_of/recheck_by; "
+        f"{len(links)} contradiction links"
+    )
+    for cid, target in links:
+        print(f"  {cid} -> {target}")
+    due = sorted(c["recheck_by"] for c in claims if c.get("recheck_by"))
+    if due:
+        print(f"Recheck window: {due[0]} to {due[-1]}")
 
     print("\nContested or preliminary claims")
     for c in claims:

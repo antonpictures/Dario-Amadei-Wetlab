@@ -312,11 +312,51 @@ not be cited as evidence that Anktiva treats aging or prevents cancer.
   the trial-status discrepancy is a transparency concern, not a finding of
   fabrication. No ORI finding, retraction, or institutional misconduct
   adjudication is recorded here.
+- **Absence of misconduct is not absence of discrepancy.** In this ledger
+  `absence_of_new_misconduct` is deliberately separate from
+  `absence_of_design_or_labeling_discrepancy`: we record zero new misconduct
+  cases **and** one terminated-trial status discrepancy (QUILT-2.023), one
+  surrogate-endpoint approval (ALC-based NSCLC), one confirmatory-design
+  mismatch (ResQ201A), and one FDA promotional warning letter (CLM-120–CLM-127).
 - **No dosing or treatment instructions** are published. This note is for
   research and public understanding of regulatory evidence.
 - If you are a patient, the relevant question is not "is it approved
   somewhere?" but "what did the trials show, and what does my oncologist
   recommend?"
+
+---
+
+## 8. Drift-control metadata and source-cluster audit (2026-12-26)
+
+The Anktiva dossier now carries explicit verification metadata in
+`data/claims.jsonl`:
+
+- **Total Anktiva claims:** 21 — 15 Track E and 6 Track C. Three Track C claims
+  (CLM-125, CLM-126, CLM-127) are **grade F / refuted** records of the
+  promotional assertions that Anktiva is a cancer vaccine, treats all cancers,
+  and prevents cancer after radiation.
+- **`as_of`:** all 21 set to 2026-12-26.
+- **`recheck_by`:** 2027-01-31 for time-sensitive regulatory and trial-status
+  claims (CLM-107, 108, 110, 116–121, 124); 2027-03-26 for slower
+  mechanism/synthesis claims (CLM-109, 111–115, 122, 123, 125–127).
+- **Explicit contradiction pairs:** CLM-116 ↔ CLM-117 (registry says
+  terminated, abstract says ongoing); refuted promotional claims point to the
+  claims or regulators that refute them (CLM-125 → CLM-121, CLM-126 → CLM-108,
+  CLM-127 → CLM-121).
+
+**Source-cluster concentration (Anktiva claims, n=21):** the most-cited
+artifacts are the FDA warning letter (8 claims), the KSA label/HCP page (5),
+the 2024 FDA approval notice (4), the JTO abstract (3), the FDA multidiscipline
+review (3), and the SFDA notice (2). Official/primary artifacts in the set
+include FDA approval notices, the FDA label, the FDA review, the FDA warning
+letter, the SFDA notice, and two ClinicalTrials.gov records; company or
+sponsor-linked artifacts include ImmunityBio releases/10-K, the KSA HCP page,
+and company-funded ASCO/JTO abstracts; Reuters is the independent press check
+for the 2023 CRL. **Limitation:** the KSA SmPC quotations are taken from the
+manufacturer's KSA HCP page (which reproduces the approved SmPC), not from a
+separately retrieved SFDA PDF. Single-source claims (CLM-112–114, 117, 120,
+121, 124, 127) are flagged by this audit and should be rechecked first if a
+source changes.
 
 ---
 

@@ -56,6 +56,37 @@ class TestValidation(unittest.TestCase):
         }
         self.assertEqual(validate_claims([claim], self.bib_keys), [])
 
+    def test_optional_metadata_validated(self):
+        claim = {
+            "id": "CLM-TEST", "track": "E", "claim": "A regulatory evidence test claim.",
+            "grade": "B", "status": "verified", "sources": ["lu2020"],
+            "date_added": "2026-12-26", "falsifier": "A contrary result", "notes": "",
+            "as_of": "2026-12-26", "recheck_by": "2026-01-01",
+            "contradicts": ["CLM-NOPE"],
+        }
+        errors = validate_claims([claim], self.bib_keys)
+        self.assertTrue(any("recheck_by is before as_of" in e for e in errors))
+        self.assertTrue(any("contradicts unknown claim" in e for e in errors))
+
+    def test_track_e_claims_carry_verification_window(self):
+        from scripts.check_claims import load_jsonl
+
+        claims = load_jsonl(ROOT / "data" / "claims.jsonl")
+        track_e = [c for c in claims if c["track"] == "E"]
+        self.assertTrue(track_e)
+        for claim in track_e:
+            self.assertTrue(claim.get("as_of"), claim["id"])
+            self.assertTrue(claim.get("recheck_by"), claim["id"])
+
+    def test_registry_claims_have_verification_timestamp(self):
+        from scripts.check_claims import load_jsonl
+
+        claims = load_jsonl(ROOT / "data" / "claims.jsonl")
+        for claim in claims:
+            if any(key.startswith("ctgov") for key in claim["sources"]):
+                self.assertTrue(claim.get("as_of"), claim["id"])
+                self.assertTrue(claim.get("recheck_by"), claim["id"])
+
     def test_under_investigation_cannot_be_grade_a(self):
         case = {
             "id": "INT-TEST", "name": "Test", "institution": "Test U",
