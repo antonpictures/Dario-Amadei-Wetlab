@@ -95,8 +95,13 @@ data/
 scripts/
   check_claims.py          schema + integrity validation of the ledger
   report.py                summary report by grade, track, and status
+  check_staleness.py       recheck-date reporter / --strict gate
+  export_presenter.py      read-only JSON exporter for the presenter
+app/
+  presenter/               interactive graph + experiment scene + talking guide
 tests/
   test_claims.py           unit tests for ledger validation
+  test_presenter.py        export freshness + grounded bridge tests
 .github/
   ISSUE_TEMPLATE/          evidence submission and claim verification templates
   workflows/ci.yml         validates ledger and bibliography on every PR
@@ -113,6 +118,21 @@ python3 -m unittest discover -s tests -v
 ```
 
 No third-party dependencies: Python 3.9+ standard library only.
+
+## Interactive evidence presenter
+
+Inside this repo: a read-only web app that lets researchers talk to the ledger
+through a claim graph, experiment visuals and a talking guide (no external
+dependencies, no network calls, no autonomous edits).
+
+```sh
+python3 app/presenter/bridge.py
+# open http://127.0.0.1:8765/
+```
+
+See [`app/presenter/README.md`](app/presenter/README.md) for endpoints,
+visual scenes, source-tier badges, staleness warnings and the missing-anchor /
+draft-patch rules.
 
 ## Humans needed
 

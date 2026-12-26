@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Amadei · Evidence Presenter</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">A</div>
+        <div>
+          <div class="brand-name">AMADEI <span>· EVIDENCE PRESENTER</span></div>
+          <div class="brand-sub">Dario Amadei's Wetlab · auditable epistemic ledger</div>
+        </div>
+      </div>
+      <div class="top-actions">
+        <span class="live-pill" id="metaPill">loading ledger…</span>
+        <button id="voiceToggle" class="pill-btn" type="button" aria-pressed="true">Voice: on</button>
+        <button id="resetBtn" class="pill-btn" type="button">Reset view</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar panel">
+        <div class="panel-head">
+          <span>Ledger explorer</span>
+          <span id="listCount" class="muted"></span>
+        </div>
+        <label class="search-wrap">
+          <span class="sr-only">Search claims</span>
+          <input id="searchInput" type="search" placeholder="Search id, claim, keyword…" autocomplete="off">
+        </label>
+        <div id="trackFilters" class="chip-row" aria-label="Filter by track"></div>
+        <div id="clusterFilters" class="chip-row" aria-label="Filter by cluster"></div>
+        <div id="claimList" class="claim-list" role="listbox" aria-label="Claims"></div>
+      </aside>
+
+      <section class="center">
+        <section class="scene-panel panel">
+          <div class="panel-head">
+            <span id="sceneTitle">Experiment / evidence scene</span>
+            <span id="sceneSub" class="muted">click a node or ask the guide</span>
+          </div>
+          <div id="scene" class="scene" aria-live="polite"></div>
+        </section>
+
+        <section class="graph-panel panel">
+          <div class="panel-head">
+            <span>Claim graph</span>
+            <span class="legend" aria-label="Graph legend">
+              <span><i class="dot" style="background:#29b6a6"></i>A</span>
+              <span><i class="dot" style="background:#69c779"></i>B</span>
+              <span><i class="dot" style="background:#f2b84b"></i>C</span>
+              <span><i class="dot" style="background:#ef6f6c"></i>D</span>
+              <span><i class="dot" style="background:#9b8cff"></i>E</span>
+              <span><i class="dot refuted"></i>F · refuted</span>
+              <span><i class="ring-demo"></i>sponsor-only</span>
+            </span>
+          </div>
+          <div id="graphWrap" class="graph-wrap">
+            <svg id="graph" role="img" aria-label="Claim graph with contradiction edges"></svg>
+          </div>
+        </section>
+      </section>
+
+      <aside class="rightbar">
+        <section class="character-panel panel" id="characterPanel">
+          <div class="character-stage">
+            <div class="face-frame">
+              <div id="face" class="face" role="img" aria-label="Amadei character"></div>
+            </div>
+            <div class="char-status-wrap">
+              <div class="char-name">AMADEI <span>· ledger guide</span></div>
+              <div class="char-state" id="charState">READY</div>
+              <div id="badgeRow" class="badge-row" aria-live="polite"></div>
+            </div>
+          </div>
+          <div id="speechBubble" class="speech-bubble" aria-live="polite">
+            I only read the ledger. Click a claim node, or ask me a question — every answer cites claim ids and recheck dates, or says it is missing an anchor.
+          </div>
+        </section>
+
+        <section class="chat-panel panel">
+          <div class="panel-head">
+            <span>Talk to the repo</span>
+            <span class="muted">read-only · no mutations</span>
+          </div>
+          <div id="chips" class="chip-row chip-wrap" aria-label="Suggested questions"></div>
+          <form id="askForm" class="ask-form">
+            <label class="sr-only" for="askInput">Ask the ledger</label>
+            <input id="askInput" type="text" placeholder="e.g. CLM-116 · sponsor-only · CellGemma benchmark" autocomplete="off">
+            <button type="submit">Ask</button>
+          </form>
+          <div id="answerMeta" class="answer-meta"></div>
+          <div id="results" class="results"></div>
+          <div id="draftPanel" class="draft-panel" hidden>
+            <div class="draft-head">
+              <span>Draft patch for human review — NOT applied</span>
+              <button id="copyDraft" type="button">Copy</button>
+            </div>
+            <pre id="draftText"></pre>
+          </div>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <span>Read-only presenter over <code>data/claims.jsonl</code> · deterministic retrieval only · no clinical advice · no dosing</span>
+      <span>“Missing anchor” means the ledger has no grounded answer — never invent one.</span>
+    </footer>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

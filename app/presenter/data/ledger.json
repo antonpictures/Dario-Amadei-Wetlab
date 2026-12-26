@@ -1,0 +1,3374 @@
+{
+  "meta": {
+    "title": "Dario Amadei's Wetlab — Evidence Presenter export",
+    "generated_at": "2026-12-26",
+    "claims": 139,
+    "integrity_cases": 26,
+    "sources": 222,
+    "mapped_source_tiers": 18,
+    "monitored_claims": 33,
+    "overdue_claims": 0
+  },
+  "source_tiers": {
+    "fdaAnktiva2024": "regulator",
+    "fdaAnktiva2026expand": "regulator",
+    "fdaAnktivaLabel2024": "regulator",
+    "fdaAnktivaReview2024": "regulator",
+    "fdaWarningAnktiva2026": "regulator",
+    "sfdaAnktiva2026": "regulator",
+    "ctgovQuilt2023": "registry",
+    "ctgovResq201a": "registry",
+    "immunitybioSfdaNSCLC2026": "sponsor",
+    "immunitybioWclc2024": "sponsor",
+    "immunitybio10k2026": "sponsor",
+    "immunitybioJan2026": "sponsor",
+    "asco2026quilt2023": "sponsor",
+    "asco2026resq": "sponsor",
+    "ksaAnktivaLung2026": "sponsor",
+    "wrangle2024jto": "sponsor",
+    "reutersAnktivaCRL2023": "independent_press",
+    "arcaQuilt2023": "third_party"
+  },
+  "claims": [
+    {
+      "id": "CLM-001",
+      "track": "A",
+      "claim": "Transient cyclic OSKM expression extended median lifespan by 33% and maximum lifespan by 18% in homozygous LAKI progeria mice (Ocampo et al., 2016).",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "ocampo2016"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent replication failing to reproduce lifespan extension under the same induction schedule",
+      "notes": "Mouse progeroid model, not normal aged mice or humans.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-002",
+      "track": "A",
+      "claim": "AAV-delivered OSK in mouse retinal ganglion cells restored youthful DNA methylation patterns, promoted axon regeneration, and reversed vision loss in glaucoma and aged mice (Lu et al., 2020).",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "lu2020"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent replication showing no methylation or functional vision recovery",
+      "notes": "Foundation for ER-100; mouse data.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-003",
+      "track": "A",
+      "claim": "FDA cleared the IND for ER-100 on 2026-01-28, authorizing a Phase 1 first-in-human trial (NCT07290244) in optic neuropathies.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "lifeBio2026ind",
+        "natBiotech2026",
+        "regalado2026jan"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "ClinicalTrials.gov record withdrawal or FDA hold",
+      "notes": "IND clearance is permission to test, not approval or proof of efficacy.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-004",
+      "track": "A",
+      "claim": "ER-100 uses intravitreal AAV-2 to deliver OSK under doxycycline-inducible control, with an 8-week oral doxycycline induction and prednisolone taper.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "lifeBio2026interim",
+        "regalado2026jan"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Published protocol showing a different vector, serotype, or induction regimen",
+      "notes": "Company disclosure plus independent reporting.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-005",
+      "track": "A",
+      "claim": "In 3 open-label OAG participants at Dose Level 1, ER-100 plus doxycycline was well tolerated through Day 56 with no dose-limiting toxicities or SAEs, and 2 of 3 showed preliminary visual-field improvement.",
+      "grade": "C",
+      "status": "preliminary",
+      "sources": [
+        "lifeBio2026interim"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Larger controlled cohort showing no safety benefit or visual-field signal beyond test-retest variability",
+      "notes": "n=3, open-label, company-reported press release (S5); DSMB escalated to Dose Level 2.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-006",
+      "track": "A",
+      "claim": "SL-100 is an oral three-molecule epigenetic-reprogramming cocktail whose composition is confidential and whose mouse data remain unpublished.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "regalado2026jun",
+        "ardd2026petty"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Publication naming the compounds and releasing the dataset",
+      "notes": "Confirmed in reporting; secrecy is the documented state of the art, not a conspiracy.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-007",
+      "track": "A",
+      "claim": "SL-100 extended maximum lifespan in LAKI progeria mice by more than 33%.",
+      "grade": "C",
+      "status": "contested",
+      "sources": [
+        "ardd2026petty",
+        "nrb2026sl100"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Peer-reviewed publication reporting no significant lifespan extension in normally aged mice",
+      "notes": "Unfinished, unblinded, small pilot; a journalist in the room reported 15.4% median gain, not significant. Maximum lifespan in an unfinished cohort of 5-6 mice is not final.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-008",
+      "track": "A",
+      "claim": "SL-100 reverses aging in humans.",
+      "grade": "D",
+      "status": "unverified",
+      "sources": [
+        "regalado2026jun",
+        "ardd2026petty"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A registered, controlled human trial demonstrating clinically meaningful rejuvenation",
+      "notes": "No registered human trial located as of 2026-12-26.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-009",
+      "track": "A",
+      "claim": "Cellular reprogramming carries a risk of tumor formation and loss of cell identity if overexpressed or insufficiently controlled.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "takahashi2006",
+        "ocampo2016",
+        "regalado2026jan"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Not applicable; established mechanism and animal observation",
+      "notes": "Primary safety constraint on all reprogramming therapeutics.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-010",
+      "track": "A",
+      "claim": "Epigenetic clock changes in humans prove increased healthspan or lifespan.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "nrb2026sl100",
+        "regalado2026jun"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Longitudinal controlled studies linking clock changes to hard clinical endpoints",
+      "notes": "Clocks are investigational surrogate proxies, not validated clinical outcomes; a clock response is not proof of rejuvenation.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-011",
+      "track": "B",
+      "claim": "AAV vectors have roughly 4.7 kb cargo capacity, are largely non-integrating, and face pre-existing neutralizing antibodies in a substantial fraction of humans.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "lu2020",
+        "natBiotech2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Not applicable; well-established vector biology",
+      "notes": "Background consensus; add dedicated primary vectorology references in next revision.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-012",
+      "track": "B",
+      "claim": "AAV-2 intravitreal delivery can transduce retinal ganglion cells in humans and trigger an innate/adaptive immune response requiring corticosteroid mitigation.",
+      "grade": "B",
+      "status": "preliminary",
+      "sources": [
+        "lifeBio2026interim",
+        "regalado2026jan"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Published Phase 1 results showing absent or severe unmanageable immunogenicity",
+      "notes": "Human tolerability data are n=3 at the lowest dose.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-013",
+      "track": "B",
+      "claim": "The Tet-On doxycycline switch used in ER-100 has been previously validated for safety in humans.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "regalado2026jan"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Published human safety data on the identical switch architecture",
+      "notes": "MIT Technology Review states this switch has not been tried in humans before; E. coli and herpesvirus-derived components raise immunogenicity concerns.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-014",
+      "track": "B",
+      "claim": "Systemic viral delivery of reprogramming factors to all organs is achievable safely in humans today.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "regalado2026jan",
+        "lu2020"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Published controlled human data demonstrating safe multi-organ transduction with bounded reprogramming",
+      "notes": "Current clinical work is local (eye); whole-body control remains unsolved.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-015",
+      "track": "C",
+      "claim": "An estimated 10-30% of US polio vaccine doses administered 1955-1963 were contaminated with SV40 from monkey kidney cell cultures, exposing an estimated 10-30 million people to live SV40.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "iom2004",
+        "cdc2024"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Not applicable; documented by retrospective testing and consensus review",
+      "notes": "Primarily IPV; ~10,000 OPV trial recipients also exposed.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-016",
+      "track": "C",
+      "claim": "US regulators required SV40 testing for new polio vaccine lots from 1961 but did not recall already-approved contaminated lots, which may have been used until 1963.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "iom2004"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Archival lot-release records showing complete recall in 1961",
+      "notes": "Documented regulatory failure; primary target for archive-based follow-up.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-017",
+      "track": "C",
+      "claim": "Epidemiologic follow-up >30 years after SV40-contaminated polio vaccination found no significantly increased rates of ependymomas, brain cancers, osteosarcomas, or mesotheliomas in the US.",
+      "grade": "B",
+      "status": "contested",
+      "sources": [
+        "jama1998",
+        "iom2004"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Updated cohort or registry analysis showing a significant elevation",
+      "notes": "IOM judged the evidence inadequate to definitively resolve causation either way.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-018",
+      "track": "C",
+      "claim": "Polio vaccines produced today are free of SV40 contamination.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "cdc2024",
+        "ema2002"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Detection of replication-competent SV40 in current lot-release testing",
+      "notes": "Sensitive PCR and cell-culture screening required for all polio vaccine bulks and seeds.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-019",
+      "track": "C",
+      "claim": "The Comirnaty production plasmid contains SV40 promoter, enhancer, origin of replication and polyA signal sequences; these are DNA regulatory elements, not SV40 virus.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "royalCommissionNZ",
+        "fda2023",
+        "tga2024"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Reconstructed plasmid map showing absence of these elements",
+      "notes": "Key distinction between a genetic element and a live oncogenic virus.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-020",
+      "track": "C",
+      "claim": "Residual plasmid DNA including SV40 promoter-enhancer-ori was detected in some tested Pfizer/BioNTech COVID-19 vaccine vials.",
+      "grade": "B",
+      "status": "contested",
+      "sources": [
+        "speicher2025",
+        "royalCommissionNZ"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Blinded multi-lab replication failing to detect these sequences in the same lots",
+      "notes": "Presence is corroborated by plasmid design; quantity and limit exceedance are disputed by achs2025.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-021",
+      "track": "C",
+      "claim": "Residual DNA in the 15 Comirnaty/Spikevax batches tested by Achs et al. was short, plasmid-derived, and below approved regulatory limits.",
+      "grade": "B",
+      "status": "contested",
+      "sources": [
+        "achs2025",
+        "speicherCritique2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Blinded multi-lab reanalysis finding fragment lengths or quantities above limits using validated recovery controls",
+      "notes": "Speicher et al. and a 2026 Oncotarget critique dispute the methodology; both sides should be read.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-022",
+      "track": "C",
+      "claim": "Current mRNA COVID-19 vaccines contain replication-competent SV40 virus or encode SV40 proteins.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "fda2023",
+        "tga2024",
+        "achs2025",
+        "royalCommissionNZ"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Isolation of infectious SV40 or detection of SV40 large T antigen expression in vaccinated recipients",
+      "notes": "Most common conflation in viral commentary; small plasmid regulatory sequences are not a virus.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-023",
+      "track": "C",
+      "claim": "mRNA COVID-19 vaccines are proven to cause cancer via SV40 sequences ('turbo cancer').",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "fda2023",
+        "tga2024",
+        "achs2025"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Controlled epidemiologic evidence establishing a causal cancer increase with dose-response",
+      "notes": "Mechanistic hypotheses exist in the literature but clinical causation is unestablished.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-024",
+      "track": "C",
+      "claim": "Drug companies deliberately poisoned the population with SV40.",
+      "grade": "D",
+      "status": "unverified",
+      "sources": [
+        "iom2004",
+        "cdc2024",
+        "fda2023"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Documented internal correspondence, manufacturing records, or whistleblower evidence of intentional harm",
+      "notes": "Documented failures are contamination, non-recall, disclosure gaps and assay disputes. Intentional poisoning has no supporting primary evidence.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-025",
+      "track": "D",
+      "claim": "Ariel Fernandez was found by ORI to have fabricated and falsified data across 12 published papers, 4 manuscripts, 1 presentation and 3 grant applications, receiving a 15-year debarment.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "oriFernandez2026",
+        "fr2026fernandez"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Vacatur of the ORI finding on appeal",
+      "notes": "See INT-001.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-026",
+      "track": "D",
+      "claim": "Eliezer Masliah, former director of NIA's Division of Neuroscience, was found by NIH to have committed research misconduct and has 32 retracted papers as of November 2026.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "bmj2026masliah",
+        "rw2026masliah"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Formal exoneration or withdrawal of the NIH finding",
+      "notes": "See INT-005; retraction count is a lower bound.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-027",
+      "track": "D",
+      "claim": "The Francis Crick Institute found Kevin Ng solely responsible for data falsification/fabrication in PMID 37046094 and PMID 35895836.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "crick2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Institutional reversal of the finding",
+      "notes": "See INT-006; other authors explicitly cleared.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-028",
+      "track": "D",
+      "claim": "Zhihao Lei falsely claimed a Cornell Ph.D. in at least eight medical-journal letters, resulting in two JAMA retractions in June 2026.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "rw2026lei"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Retraction notices being corrected to show accurate credentials",
+      "notes": "See INT-013; credential metadata error, not data fabrication.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-029",
+      "track": "D",
+      "claim": "A 2026 Nature investigation found a network of sham scientific societies selling honorifics and listing prominent researchers as members without consent.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "nature2026shamSocieties"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Evidence that the investigated entities are legitimate chartered societies",
+      "notes": "See INT-015; investigate specific entities before naming them.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-030",
+      "track": "D",
+      "claim": "More than 50 cell-ageing studies apparently used the wrong (E. coli) beta-galactosidase antibody, with no misconduct finding announced as of August 2026.",
+      "grade": "B",
+      "status": "contested",
+      "sources": [
+        "nature2026antibody"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Manufacturer/journal review showing the antibodies were appropriate for the application",
+      "notes": "Methodological error, not adjudicated fraud. Do not list affected authors in the misconduct register.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-031",
+      "track": "B",
+      "claim": "The Sinclair-lab AAV-TRE-OSK expression plasmid contains an SV40-derived regulatory element (SV40pA) in addition to the TRE3G doxycycline-responsive promoter, with OSK delivered by an AAV2 or AAV9 capsid.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "lu2020",
+        "macip2024"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Published vector maps showing no SV40-derived sequence in the OSK cassette",
+      "notes": "Direct DNA-level link between SV40 regulatory elements and Sinclair's OSK delivery system; SV40 is a sequence, not the delivery virus. See docs/notes/2026-12-26-hayflick-sv40-and-osk-delivery.md.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-032",
+      "track": "B",
+      "claim": "HEK293T cells used to manufacture clinical-grade AAV vectors carry SV40 large T antigen to boost yield; residual full-length transcription-competent SV40T DNA was undetectable in tested AAV8/9/rh.10 preparations.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "de2023",
+        "croissant2023"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Detection of full-length transcription-competent SV40T or SV40T mRNA in purified clinical AAV lots",
+      "notes": "Low levels of a 129 bp SV40T amplicon were detected; T-antigen-negative HEK293 lines are being developed to remove the sequence entirely.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-033",
+      "track": "A",
+      "claim": "Hayflick and Moorhead (1961) established that normal human diploid fibroblasts have a finite replicative lifespan (~50 doublings), and Hayflick developed the WI-38 cell strain in 1962 for vaccine production and aging research.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "hayflick1961",
+        "leonardhayflickResearch"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Not applicable; foundational primary literature",
+      "notes": "The Hayflick limit is the senescence barrier that both SV40 T antigen and reprogramming approaches engage.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-034",
+      "track": "A",
+      "claim": "SV40 large T antigen bypasses the Hayflick limit/senescence by inactivating p53 and pRb, whereas transient OSK reprogramming seeks epigenetic resetting without disabling those tumor suppressors.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "genesdev2010",
+        "ijms2021",
+        "physrev2018",
+        "lu2020"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Evidence that bounded OSK expression achieves rejuvenation primarily through p53/pRb inactivation",
+      "notes": "Same biological barrier, opposite safety strategy: viral oncogene vs transient epigenetic modulation.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-035",
+      "track": "C",
+      "claim": "Leonard Hayflick discovered the SV40 virus in 1960.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "iom2004",
+        "hayflick1961"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Primary 1960 publications crediting Hayflick with SV40 discovery",
+      "notes": "SV40 was discovered by Bernice Eddy and reported by Sweet & Hilleman (1960). Hayflick defined the finite lifespan of normal cells and studied SV40 transformation of WI-38.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-036",
+      "track": "B",
+      "claim": "Sinclair's ER-100 / AAV-OSK system uses SV40 as its delivery capsid or contains live SV40 virus.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "lu2020",
+        "macip2024",
+        "lifeBio2026interim",
+        "de2023"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Detection of replication-competent SV40 in the ER-100 drug product",
+      "notes": "Delivery is AAV2 intravitreally; SV40 appears only as a polyadenylation element and in HEK293T manufacturing history.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-037",
+      "track": "D",
+      "claim": "A three-year MIT/Whitehead investigation found Gregory Wyant solely and fully responsible for problematic data in a 2018 Science ribophagy paper, which Science retracted on 2026-12-17.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "rw2026wyant",
+        "scienceRetraction2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Published institutional reversal of the investigation findings",
+      "notes": "Added in 2026-12 monthly sweep; senior author David Sabatini was cleared.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-038",
+      "track": "D",
+      "claim": "ORI found Liping Zhang intentionally falsified/fabricated Western blot and microscopy images across 3 unpublished manuscripts and 4 NIH grant applications, with a 2-year federal debarment.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "oriZhang2025",
+        "fr2025zhang"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Vacatur of the ORI finding on appeal",
+      "notes": "Added in 2026-12 monthly sweep; primary ORI summary and Federal Register notice.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-039",
+      "track": "D",
+      "claim": "The American Economic Review retracted Michela Giorcelli's 2019 paper on 2026-12-01 after nine author-supplied images purporting to be 1950s archival records were found to contain modern digital-era typography.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "rw2026giorcelli",
+        "aerRetraction2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Reinstatement of the paper with authenticated archival images",
+      "notes": "Journal retraction; author disagrees; no institutional misconduct finding as of 2026-12-26.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-040",
+      "track": "B",
+      "claim": "Liver-targeted lipid nanoparticle delivery of nucleoside-modified OSKM mRNA induced transient hepatocyte dedifferentiation and enhanced liver regeneration after acetaminophen injury in mice.",
+      "grade": "B",
+      "status": "preliminary",
+      "sources": [
+        "cellRepMed2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent replication showing no regenerative benefit or unacceptable innate immune activation",
+      "notes": "Non-viral, DNA-free delivery route; preclinical only.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-041",
+      "track": "B",
+      "claim": "Focused-ultrasound blood-brain barrier opening combined with engineered AAV capsids produced >10-fold improvement in on-target neuronal transduction and reduced peripheral transduction in mice.",
+      "grade": "B",
+      "status": "preliminary",
+      "sources": [
+        "natComm2024fus",
+        "pmc11892011"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Nonhuman-primate or human studies showing no targeting gain or safety barriers",
+      "notes": "Two mouse strains tested; CNS delivery remains disease-specific.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-042",
+      "track": "A",
+      "claim": "In a mouse heart model of in vivo partial reprogramming, 6 days of OSKM expression improved cardiac function whereas 12 days resulted in neoplasms and death.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "ageRev2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Original study data contradicting the duration-dependent toxicity threshold",
+      "notes": "Cited via 2026 Ageing Research Reviews table (Chen et al. 2021); add primary paper to sources.bib in next pass. Central argument for transient/bounded expression.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-043",
+      "track": "A",
+      "claim": "Inducible I-PpoI DNA breaks at non-coding sites (ICE mice) produced accelerated aging-like phenotypes without detectable mutation increases, partially reversible by OSK reprogramming.",
+      "grade": "B",
+      "status": "contested",
+      "sources": [
+        "yang2023cell",
+        "timmons2024",
+        "yang2024reply",
+        "pmc10592682"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Demonstration that the phenotypes are fully explained by I-PpoI cytotoxicity/p53 activation rather than epigenetic information loss",
+      "notes": "Sufficiency of DNA-break repair to cause aging-like phenotypes is supported; causal primacy of epigenetic loss is formally contested in Cell 2024.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-044",
+      "track": "A",
+      "claim": "A physically identifiable 'backup copy' of youthful epigenetic information has been located in mammalian cells.",
+      "grade": "D",
+      "status": "unverified",
+      "sources": [
+        "yang2023cell",
+        "timmons2024",
+        "startalk2024"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Identification and experimental validation of a specific molecule or genomic locus that stores and restores youthful epigenetic information",
+      "notes": "Central analogy in Sinclair's Information Theory of Aging; remains an inference, not a located entity.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-045",
+      "track": "B",
+      "claim": "Doxycycline-inducible OSK gene therapy restored visual function and axon survival in a nonhuman primate NAION model (ARVO 2023, 6 treated vs 4 control).",
+      "grade": "C",
+      "status": "preliminary",
+      "sources": [
+        "arvo2023nhp"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Peer-reviewed publication failing to reproduce pERG or axon-density improvement in NHPs",
+      "notes": "Conference press release (S5), not a full peer-reviewed paper; methodological details limited.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-046",
+      "track": "A",
+      "claim": "Systemic AAV9-OSK in 124-week-old male wild-type mice increased median remaining lifespan from 8.86 to 18.5 weeks (+109%), corresponding to ~7% of total median lifespan (133 to 142.5 weeks).",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "macip2024"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent replication failing to show a lifespan or frailty benefit",
+      "notes": "Males only; company-run (Rejuvenate Bio); no empty-virus control in main text. Denominator matters: 109% remaining = ~7% total.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-047",
+      "track": "A",
+      "claim": "Oral NMN supplementation (250 mg/day for 12 weeks) raised blood NAD+ and related metabolite levels in healthy older men.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "igarashi2022"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Larger controlled trial showing no NAD+ elevation",
+      "notes": "RCT funded by Mitsubishi Corporation Life Sciences.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-048",
+      "track": "A",
+      "claim": "Oral NMN supplementation reliably improves physical function and metabolic health in older adults.",
+      "grade": "C",
+      "status": "contested",
+      "sources": [
+        "igarashi2022",
+        "akasaka2023",
+        "chen2024nmnmeta"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Not applicable; evidence is already mixed across RCTs",
+      "notes": "Igarashi 2022 reported gait/grip improvements; Akasaka 2023 found no grip/walking benefit; 2024 meta-analysis found no metabolic benefit.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-049",
+      "track": "A",
+      "claim": "Increasing one's intelligence or fitness during life can be passed to children via epigenetic inheritance in humans.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "boskovic2018",
+        "startalk2024"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Controlled human multigenerational evidence of acquired cognitive gains transmitted via germline epigenetic marks",
+      "notes": "Mammalian germline and early-embryo reprogramming erases most DNA methylation; limited escape regions do not support this claim.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-050",
+      "track": "A",
+      "claim": "Sinclair's March 2024 forecast that human OSK eye trials would begin 'next year' (2025) was met.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "startalk2024",
+        "lifeBio2026firstdose"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Documentation of first human dosing before 2026-01-01",
+      "notes": "ER-100 IND cleared 2026-01-28; first participant dosed 2026-06-09. Tracked as a forecast check, not misconduct.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-051",
+      "track": "B",
+      "claim": "As little as 72 bp of the SV40 enhancer acts as a DNA nuclear targeting sequence (DTS), binding NLS-bearing transcription factors and importins to deliver plasmid DNA into nuclei of non-dividing cells, increasing in vivo expression up to >40-fold.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "pmc4084667",
+        "pmc4152905",
+        "pmc2835029",
+        "young2003"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Controlled in vivo studies showing no nuclear uptake advantage for SV40 DTS over isogenic plasmids",
+      "notes": "Unique to SV40 among tested viral enhancers (CMV and RSV fail). Mechanistic bridge between Track B and Track C residual-DNA debate.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-052",
+      "track": "B",
+      "claim": "Adding the SV40 DTS increases transgene expression in lipofection-based non-viral delivery.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "dts2011negative"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Replicated lipofection studies with matched nuclear copy-number measurements showing a DTS benefit",
+      "notes": "Negative result in Pharmaceutical Research 2011; DTS benefit is route/formulation-dependent, not universal.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-053",
+      "track": "B",
+      "claim": "Replication-defective SV40-derived vectors, SV40 pseudovirions, and polyomavirus capsid-exchange vectors can deliver transgenes to dividing and non-dividing cells, with in vitro packaging up to 17.7 kb.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "rSV402000",
+        "pseudovirion1997",
+        "pseudovirion2004",
+        "polyoma2008",
+        "jcv2011"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Studies showing these platforms cannot transduce the claimed cell types or cargo sizes",
+      "notes": "Peer-reviewed preclinical literature; no approved human SV40-derived vector product.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-054",
+      "track": "B",
+      "claim": "A replication-defective SV40-derived vector (Nimvec) enables repeat dosing in mice because humans lack pre-existing anti-SV40 capsid immunity.",
+      "grade": "C",
+      "status": "preliminary",
+      "sources": [
+        "nimvec2025"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Published peer-reviewed or clinical data showing neutralizing anti-SV40 immunity after first dose or failure of re-dosing",
+      "notes": "Company ESGCT 2025 conference poster (S5); 5.2 kb cargo, GM1 entry, liver expression in mice. Distinct advantage over AAV re-dosing.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-055",
+      "track": "C",
+      "claim": "The SV40 enhancer in residual mRNA-vaccine plasmid DNA is proven to drive nuclear integration and cancer in vaccinated people.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "fda2023",
+        "tga2024",
+        "dts2011negative",
+        "achs2025"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Controlled human evidence of SV40-enhancer-mediated genomic integration and a corresponding cancer increase",
+      "notes": "DTS nuclear import of intact microinjected plasmids is real (CLM-051); extrapolation to small fragmented residual DNA in LNP products is unproven.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-056",
+      "track": "A",
+      "claim": "Dias & Ressler's 2014 mouse olfactory fear-conditioning study (cherry blossom / acetophenone) is robustly replicated across independent labs for F1 and F2 generations.",
+      "grade": "C",
+      "status": "contested",
+      "sources": [
+        "dias2014",
+        "francis2014",
+        "boskovic2018"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Multi-lab pre-registered replication failing to detect F1/F2 behavioural or methylation effects",
+      "notes": "Francis 2014 excess-success analysis estimated 0.4% probability of the full reported result set; authors replied with supplemental null data; no retraction or misconduct finding. BBC 2024 presents it as settled.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-057",
+      "track": "A",
+      "claim": "Epigenetic drugs that reverse disease-associated epigenetic marks (DNMT and HDAC inhibitors such as azacitidine, decitabine, vorinostat) are FDA-approved cancer therapies.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "epiDrugs2024"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Withdrawal of approvals or evidence these drugs do not act via epigenetic mechanisms",
+      "notes": "BBC 2024 frames this as future speculation; it has been established oncology practice since 2004.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-058",
+      "track": "D",
+      "claim": "Retracted clinical trials continue to contaminate meta-analyses and clinical practice guidelines, with 23.5% of 1,330 retracted trials affecting 4,095 meta-analyses in the VITALITY study.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "vitaly2025",
+        "jme2011",
+        "scientometrics2020"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Updated bibliometric analysis showing retracted trial citations are systematically removed from evidence syntheses",
+      "notes": "Documents the concrete patient-safety harm of fabricated clinical research; justification for Track D.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-059",
+      "track": "A",
+      "claim": "OpenAI's GPT-4b micro redesigned SOX2 and KLF4 (RetroSOX/RetroKLF) produced >50-fold higher expression of stem-cell reprogramming markers than wild-type in vitro, with company-reported replication across donors and delivery methods.",
+      "grade": "C",
+      "status": "preliminary",
+      "sources": [
+        "openaiRetro2025",
+        "regalado2025gpt4b"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent peer-reviewed publication failing to reproduce the >50-fold effect or showing genomic instability",
+      "notes": "Company blog (S5); MIT Technology Review called measures preliminary; no peer-reviewed paper located as of 2026-12.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-060",
+      "track": "B",
+      "claim": "Arc Institute's Evo model designed EvoCas9-1, a functional CRISPR-Cas system unknown in nature (~73% identity to SpCas9), validated on the 11th tested design.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "evo2024"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent lab showing EvoCas9-1 lacks comparable editing activity",
+      "notes": "In vitro activity comparable to SpCas9; novel variant, not an entirely new editing modality.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-061",
+      "track": "A",
+      "claim": "In a 71-patient randomized phase 2a trial, the AI-discovered TNIK inhibitor rentosertib (60 mg QD) improved forced vital capacity by +98.4 mL at 12 weeks versus -20.3 mL for placebo, with similar adverse-event rates.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "rentosertib2025"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Larger longer trial showing no FVC benefit or unacceptable safety",
+      "notes": "Primary endpoint was safety; quality-of-life inconclusive; all 22 sites in China; signal, not established efficacy.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-062",
+      "track": "A",
+      "claim": "Isomorphic Labs had its first AI-designed cancer drug in human clinical trials by January 2026.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "reuters2026",
+        "lifeSciDaily2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "ClinicalTrials.gov registration, company announcement, or report of first patient dosed before 2026-02-01",
+      "notes": "Reuters (2026-01-20) reported trials delayed to end-2026; as of Nov 2026 programs remain preclinical with no dosed patient. Video overstates this; low-quality aggregators claiming a Jan 2026 FDA clearance are unverified.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-063",
+      "track": "A",
+      "claim": "Unity Biotechnology's senolytic UBX0101 failed its Phase 2 knee osteoarthritis trial (n=183), showing no statistically significant pain improvement over placebo at 12 weeks (p=0.52, 0.81, 0.99).",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "unity2020",
+        "unity2021"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Not applicable; primary SEC filing and peer-reviewed publication agree",
+      "notes": "First-class negative result: mouse senolytic success did not translate to humans; program discontinued.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-064",
+      "track": "A",
+      "claim": "Resveratrol is proven to not work.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "howitz2003",
+        "kaeberlein2005"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Not applicable; blanket negative about all resveratrol biology is unsupported",
+      "notes": "Narrower claim is valid: the original yeast SIRT1 lifespan mechanism failed replication (grade C/B). Human metabolic outcomes remain limited/mixed, not uniformly null.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-065",
+      "track": "A",
+      "claim": "Dong et al. (2016) established a hard biological limit to human maximum lifespan around 115 years.",
+      "grade": "C",
+      "status": "contested",
+      "sources": [
+        "dong2016",
+        "brown2017",
+        "newman2017"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Not applicable; multiple published methodological critiques already undercut the claim",
+      "notes": "2017 Nature Breakthroughs of Concern: data-driven 1995 split, n=21/12 regressions, log(0) vs log(1) error, plateau driven by Jeanne Calment's single 122-year point.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-066",
+      "track": "A",
+      "claim": "The 2023 MASAI clinical safety analysis found AI-supported mammography detected far more cancers than standard double reading.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "masai2023"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Published primary analysis reporting a significantly higher cancer detection rate in the AI arm",
+      "notes": "The 2023 prespecified safety analysis (~80,000 women) found a similar cancer detection rate and lower reading workload; later follow-up found more interval cancers detected, still no proved mortality reduction.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-067",
+      "track": "A",
+      "claim": "Longevity escape velocity will arrive by 2035–2055, so most people reading this will live indefinitely.",
+      "grade": "D",
+      "status": "unverified",
+      "sources": [
+        "aiVideo2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Validated forecasting model with out-of-sample accuracy demonstrating a dated LEV threshold",
+      "notes": "Popular comment (S6) extrapolating period life expectancy; confuses average lifespan gains with maximum lifespan ceiling.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-068",
+      "track": "A",
+      "claim": "SpudCell (Gaut et al., 2026 preprint) is a liposome-based synthetic cell system with a 90.3 kb genome across seven plasmids and 36 purified PURE proteins that completes five cycles of feeding, growth, genome replication and division.",
+      "grade": "C",
+      "status": "preliminary",
+      "sources": [
+        "gaut2026spudcell",
+        "bioticSpudcell2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Peer review or independent replication showing the seven-plasmid / 90.3 kb architecture fails to complete the reported cycles",
+      "notes": "Not peer reviewed as of 2026-12-24. Authors report 30% of cells retain all seven plasmids after five generations and cannot make ribosomes, tRNAs or amino acids; PURE enzymes supplied externally.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-069",
+      "track": "A",
+      "claim": "SpudCell is the first synthetic cell built bottom-up from non-living components to complete a full cell cycle (feeding, growth, genome replication and division).",
+      "grade": "C",
+      "status": "preliminary",
+      "sources": [
+        "gaut2026spudcell",
+        "quantaSpudcell2026",
+        "bioticSpudcell2026",
+        "hutchison2016",
+        "gibson2010"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A prior bottom-up system completing the same cycle, or failure to reproduce the reported cycle",
+      "notes": "Novelty is the bottom-up complete cycle; top-down JCVI syn1.0 and syn3.0 already grew and divided. Experts praise the feat but stress it is not alive and not peer reviewed.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-070",
+      "track": "A",
+      "claim": "SpudCell's genome consists of nine DNA plasmids.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "gaut2026spudcell",
+        "bioticSpudcell2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Not applicable; Table S6 and Figure 3o-p show seven plasmids",
+      "notes": "Preprint lists seven plasmids (Table S6; 'all seven plasmids' in 30% retention result) though one Results sentence says 'eight plasmids' (internal slip). Biotic overview says 'nine separate DNA molecules' while its own breakdown and FAQ say seven; the video repeated the overview typo.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-071",
+      "track": "A",
+      "claim": "SpudCell's 90.3 kb synthetic genome encodes 36 genes, far fewer than the roughly 4,460 genes of a standard lab E. coli strain.",
+      "grade": "C",
+      "status": "preliminary",
+      "sources": [
+        "gaut2026spudcell",
+        "scienceSpudcell2026",
+        "nytSpudcell2026",
+        "bioticSpudcell2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent annotation showing a substantially different gene count",
+      "notes": "Both '36 enzymes' (purified PURE proteins) and '36 genes' (genome) are correct; not a conflation. Genome lacks ribosomal proteins/rRNA, tRNAs, EF-Tu, amino acids and nucleotides; supplied externally. Not peer reviewed as of 2026-12-24.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-072",
+      "track": "A",
+      "claim": "SpudCell is a living, self-sufficient organism.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "quantaSpudcell2026",
+        "sciAmSpudcell2026",
+        "bioticSpudcell2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Not applicable; authors and outside experts describe it as not alive and auxotrophic",
+      "notes": "Adamala calls it 'a pretty poor cell'; needs feeder liposomes for lipids, ribosomes and enzymes; division in multi-generation experiments was mechanical; degrades after 5-10 generations. Video itself says most don't consider it truly alive.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-073",
+      "track": "A",
+      "claim": "SpudCell demonstrates autonomous Darwinian evolution.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "gaut2026spudcell",
+        "quantaSpudcell2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Not applicable; mutation was introduced by researchers and division was mechanical",
+      "notes": "Preprint shows selection and competition after introducing a beneficial mutation; no random mutation system and stochastic plasmid partitioning. Quanta: 'not quite natural selection'.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-074",
+      "track": "D",
+      "claim": "The SpudCell manuscript was rejected by Cell after a reviewer said SpudCells were not 'real biology'; the authors then sent the 190-page manuscript to journalists under embargo before posting it to bioRxiv, and it remained non-peer-reviewed as of 2026-12-24.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "scienceSpudcell2026",
+        "spectrumSpudcell2026",
+        "smcSpain2026",
+        "sciAmSpudcell2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Cell or the authors publishing a decision letter contradicting the account",
+      "notes": "Reported on the record by Adamala; Cell's decision letter is not public. Multiple independent outlets and SMC España corroborate the embargo-first rollout. No formal misconduct finding.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-075",
+      "track": "D",
+      "claim": "The pre-peer-review media rollout of SpudCell has been formally adjudicated as research misconduct.",
+      "grade": "D",
+      "status": "unverified",
+      "sources": [
+        "smcSpain2026",
+        "scienceSpudcell2026",
+        "spectrumSpudcell2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A documented institutional, ORI or journal misconduct adjudication or retraction",
+      "notes": "Critics call it 'marketing, not science' (Raya Chamorro) and 'an unusual way of doing things' (Göpfrich); defenders (Endy) call it a gift. No institution, regulator or court finding; not in the integrity register.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-076",
+      "track": "A",
+      "claim": "A single dendritic plateau potential can produce a new hippocampal CA1 place field in a single trial (behavioral timescale synaptic plasticity, BTSP).",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "bittner2015",
+        "bittner2017",
+        "madar2025btsp",
+        "magee2026btsp"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent failure to reproduce single-trial plateau-induced place fields",
+      "notes": "Bittner et al. 2017: place fields produced in vivo in a single trial by potentiation of inputs arriving seconds before and after complex spiking.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-077",
+      "track": "A",
+      "claim": "BTSP operates on a timescale of seconds (about 6-8 s before and after the plateau potential), not milliseconds.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "bittner2017",
+        "madar2025btsp",
+        "quantaBtsp2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Failure to replicate seconds-scale potentiation or demonstration of a millisecond window",
+      "notes": "The video rounds to 'about 10 seconds wide'; Quanta and the published reviews say 6-8 s / 'many seconds'.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-078",
+      "track": "A",
+      "claim": "BTSP has replaced Hebbian plasticity (STDP) as the main mechanism of learning.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "quantaBtsp2026",
+        "magee2026btsp",
+        "madar2025btsp"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Not applicable; reviews describe parallel and coexisting mechanisms",
+      "notes": "Most neuroscientists agree BTSP works alongside Hebbian plasticity, not instead of it; mechanism still 'speculative'; video itself quotes 'more like a spectrum', but comments overstate.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-079",
+      "track": "A",
+      "claim": "BTSP induction is rare: at most 0.5 plateau potentials per 100 spikes in a novel environment and 0.2 per 100 in a familiar one.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "madar2025btsp"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Direct measurement reporting much higher induction rates",
+      "notes": "From Madar et al. 2025 analysis of place fields and simulations; the video omits this caveat.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-080",
+      "track": "A",
+      "claim": "The nuclear pore complex central plug is a highly mobile cluster of karyopherins, cargo and FG-nucleoporins that continuously remodels the transport barrier.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "kozai2025npc",
+        "quantaNpc2026",
+        "raveh2025pnas"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent replication failing to find the karyopherin/cargo central plug or showing a static barrier",
+      "notes": "HS-AFM at millisecond resolution plus mass spectrometry; recapitulated in DNA-origami nanopores with transport factors; yeast NPCs; single peer-reviewed study.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-081",
+      "track": "A",
+      "claim": "The gel-versus-brush debate over the nuclear pore permeability barrier has been definitively settled.",
+      "grade": "D",
+      "status": "contested",
+      "sources": [
+        "quantaNpc2026",
+        "dekker2025natcommun",
+        "sau2025nature",
+        "kozai2025npc"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A consensus statement or independent replication resolving the organization of the central channel",
+      "notes": "Hoelz: not a nail in the coffin for the gel model, 'probably somewhere in the middle'; Dekker 2025 model mixes brush-like and condensate behaviour; Musser MINFLUX tracked transport only in a ~40-50 nm peripheral annulus, consistent with the plug blocking the centre.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-082",
+      "track": "A",
+      "claim": "Two-colour 3D MINFLUX tracking shows nuclear import and export through the pore share overlapping paths within a ~40-50 nm annulus of the central channel.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "sau2025nature"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent tracking showing spatially separated import and export lanes",
+      "notes": "Sau et al., Nature 640:821-827 (2025-03-19); translocation about 1,000-fold slower than free diffusion in solution.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-083",
+      "track": "A",
+      "claim": "Karyopherins both carry cargo through the nuclear pore and strengthen the permeability barrier of the pore.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "kozai2025npc",
+        "dekker2025natcommun"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent evidence that transport factors do not contribute to barrier integrity",
+      "notes": "Kozai 2025: Kaps stabilise FG-domain fluctuations at the pore centre, forming the mobile plug; Dekker 2025 simulation: NTRs raise the energetic cost of inert cargo translocation.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-084",
+      "track": "C",
+      "claim": "The psychoactive compound in Lanmaoa asiatica responsible for Lilliputian hallucinations remains unidentified as of December 2026.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "domnauer2026lanmaoa",
+        "nhmu2025lanmaoa",
+        "bbc2026lanmaoa",
+        "utah2026lanmaoa"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Publication isolating and structurally characterizing a compound that reproduces the syndrome",
+      "notes": "No peer-reviewed isolation or structure. Researchers describe the active agent as a novel unidentified metabolite.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-085",
+      "track": "A",
+      "claim": "Genome mining of the Lanmaoa asiatica holotype (HKAS 54094) found no close BLAST hits to the canonical psilocybin (PsiD/K/M/H) or ibotenic acid (IboA/C/D/F/G1/G2/H) biosynthetic genes.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "domnauer2026lanmaoa"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent analysis finding close homologs of these genes in L. asiatica or another Lanmaoa species",
+      "notes": "Single peer-reviewed genome; absence of canonical homologs does not exclude a convergent biosynthetic route.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-086",
+      "track": "A",
+      "claim": "The University of Utah team reports that chemical analyses as well as genome mining found no known psychoactive compounds in Lanmaoa asiatica, but the peer-reviewed 2026 paper reports only the genome-mining result.",
+      "grade": "C",
+      "status": "preliminary",
+      "sources": [
+        "bbc2026lanmaoa",
+        "nhmu2025lanmaoa",
+        "utah2026lanmaoa",
+        "domnauer2026lanmaoa"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Publication of LC-MS/NMR data detecting a known hallucinogen, or confirmation that chemical testing was published separately",
+      "notes": "Chemical data are described in interviews and press releases; no analytical data table located in the Mycologia paper.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-087",
+      "track": "A",
+      "claim": "antiSMASH analysis of the Lanmaoa asiatica genome predicts NRPS, NRPS-like, terpene, hybrid T1PKS+terpene and fungal RiPP-like biosynthetic gene clusters; the only matches to known BGCs are atromentin and (+)-delta-cadinol.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "domnauer2026lanmaoa"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Re-annotation showing different cluster content or expression data linking a cluster to the activity",
+      "notes": "BGC prediction is not evidence of expression or of the hallucinogenic compound.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-088",
+      "track": "A",
+      "claim": "The 2026 Lanmaoa phylogenomic study sequenced 53 genomes and recognized 17 species including four new species; the authors state that L. asiatica is the only psychoactive species in the genus.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "domnauer2026lanmaoa",
+        "utah2026lanmaoa"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent phylogenomics reducing species count or documenting psychoactivity in another Lanmaoa species",
+      "notes": "9 species known from North America, 5 Asia, 2 Central/South America, 1 Europe. 'Only psychoactive species' is Domnauer's statement in the @theU interview, not an explicit sentence in the paper. Paper abstract says 'six novel combinations' while results and taxonomy list five (copy-edit inconsistency; see CLM-105).",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-089",
+      "track": "C",
+      "claim": "In a 2023 Yunnan hospital series of 81 Lanmaoa asiatica poisonings, visual hallucination was the most common first symptom (69.1%), neuropsychiatric onset was delayed 12-24 h in 69.4%, GI symptoms began within 6 h in 78.7%, labs were normal, median stay was 3 days and no patient died.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "dai2024lanmaoa"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Larger prospective cohort showing different timing, severity or mortality",
+      "notes": "Single-centre retrospective study, 2023 admissions; referral bias possible.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-090",
+      "track": "C",
+      "claim": "Untargeted plasma metabolomics of 20 Lanmaoa asiatica patients found 914 differential metabolites, with 5-methoxytryptophan and protocatechuic acid significantly upregulated, and the authors state there are no specific antidotes.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "dai2025lanmaoa"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Larger controlled study showing no reproducible metabolite signature or identification of the toxin among these metabolites",
+      "notes": "5-MTP is an endogenous tryptophan metabolite; elevation may be a response marker, not the mushroom toxin.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-091",
+      "track": "A",
+      "claim": "A systematic review of 226 published lilliputian hallucination cases found 61% visual and 39% multimodal phenomena, 97% perceived as grounded in the real environment, with 62% recovery, 18% chronicity and 8% death.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "blom2021lilliputian"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A larger or prospective cohort finding materially different phenomenology or outcomes",
+      "notes": "Etiology heterogeneous: schizophrenia spectrum, alcohol use disorder and vision loss account for about 50%; CNS pathology about a third. Shows the syndrome is not specific to L. asiatica.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-092",
+      "track": "C",
+      "claim": "Historical Papua New Guinea 'mushroom madness' (komugl tai/ndaadl) represents the same specific L. asiatica Lilliputian hallucination reported in Yunnan and the northern Philippines.",
+      "grade": "D",
+      "status": "unverified",
+      "sources": [
+        "reay1960",
+        "treu2006png",
+        "thomas2002nicotine",
+        "bbc2026lanmaoa"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "DNA-verified PNG specimens of L. asiatica and clinical observation of the same tiny-people vision",
+      "notes": "Primary ethnography describes running amok, dancing, shivering and aphasia, not predominantly tiny figures; 'nonda' is a generic mushroom term; Hofmann found no active compound in 1960s specimens; Thomas 2002 proposed nicotine poisoning. Identity of PNG mushroom unresolved.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-093",
+      "track": "C",
+      "claim": "Lanmaoa asiatica mushroom extracts produce behavioral changes in mice, described as hyperactivity followed by a long stupor.",
+      "grade": "D",
+      "status": "preliminary",
+      "sources": [
+        "bbc2026lanmaoa",
+        "nhmu2025lanmaoa"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Controlled peer-reviewed bioassay failing to replicate the behavioral phenotype",
+      "notes": "Reported by the researcher in interviews; not peer reviewed; blinding, dose, route and sample sizes not available.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-094",
+      "track": "C",
+      "claim": "A December 2026 Research Square virtual-screening preprint proposes beta-carboline alkaloids (1,2,3,4-tetrahydro-1-oxo-beta-carboline, 1-methoxycarbonyl-beta-carboline) and 5-methoxytryptophan as candidate 5-HT2A agonists in Lanmaoa asiatica.",
+      "grade": "D",
+      "status": "preliminary",
+      "sources": [
+        "zou2026virtual"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Functional receptor assays failing to show activity at achievable concentrations",
+      "notes": "Molecular docking only, no bench pharmacology; the beta-carboline plus tryptamine synergy is a hypothesis; preprint not peer reviewed.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-095",
+      "track": "C",
+      "claim": "Published chemistry has isolated beta-carbolines, two new pyrrole alkaloids (asiaticain A and B), pulvinic-acid pigments (variegatic acid, xerocomic acid and related compounds) and other constituents from Lanmaoa asiatica, none experimentally linked to the hallucinations.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "zhang2025lanmaoa",
+        "li2026pyrrole",
+        "wang2024pulvinic"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A controlled bioassay linking one isolated compound to the hallucination phenotype",
+      "notes": "Zhang 2025 screened anti-inflammatory activity only; Li 2026 tested anti-inflammatory activity; Wang 2024 characterized bruising pigments.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-096",
+      "track": "A",
+      "claim": "The hallucinogenic effects of Lanmaoa asiatica are mediated by epigenetic programming of synaptic receptor genes.",
+      "grade": "D",
+      "status": "unverified",
+      "sources": [
+        "domnauer2026lanmaoa",
+        "nhmu2025lanmaoa",
+        "blom2021lilliputian"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A study showing chromatin changes are necessary for the hallucination phenotype",
+      "notes": "Speculative; no DNA methylation, histone or chromatin data from any L. asiatica experiment; acute hallucination is a receptor/circuit phenomenon.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-097",
+      "track": "A",
+      "claim": "A secondary-metabolite gene cluster in Lanmaoa asiatica is epigenetically silenced or activated in relation to psychoactivity.",
+      "grade": "D",
+      "status": "unverified",
+      "sources": [
+        "domnauer2026lanmaoa"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "RNA-seq or chromatin data showing regulated cluster expression linked to the compound",
+      "notes": "No expression, chromatin or epigenomic data are reported; genome has uncharacterized predicted BGCs only.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-098",
+      "track": "C",
+      "claim": "Haff disease is rhabdomyolysis within 24 h of eating cooked freshwater fish or crustaceans; its heat-stable toxin remains unidentified, and palytoxin-like compounds detected in some Brazilian Haff samples are not established as causal.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "xu2024haff",
+        "pierezan2024haff"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Isolation of a specific toxin reproducing rhabdomyolysis",
+      "notes": "First described in Europe in 1924; outbreaks in China (crayfish), US (buffalo fish), Brazil; supportive care only; no specific antidote.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-099",
+      "track": "C",
+      "claim": "Pine mouth syndrome is a delayed bitter or metallic taste 12-48 h after eating pine nuts, linked mainly to Pinus armandii and possibly P. massoniana, lasting days to weeks; the specific toxin or mechanism is unidentified and no proven therapy exists.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "destaillats2011pine",
+        "kwegyir2013pine",
+        "ballin2012pine",
+        "nsw2026pinemouth"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Identification of the causal compound or a controlled trial of a specific treatment",
+      "notes": "Oxidation hypothesis weakened; TAS2R38 taster status proposed from a single case only.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-100",
+      "track": "C",
+      "claim": "Ichthyoallyeinotoxism (e.g., from Sarpa salpa) causes hours-long visual/auditory hallucinations and nightmares; the exact toxin is unknown and candidate explanations include algal indole alkaloids or ciguatoxin-like compounds.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "deharo2006fish",
+        "bellassoued2014fish",
+        "orsolini2018fish"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Isolation of the specific neurotoxin and reproduction of the syndrome",
+      "notes": "Rat gavage studies found viscera and liver extracts more toxic than flesh/brain and reduced brain acetylcholinesterase.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-101",
+      "track": "A",
+      "claim": "Jumping Frenchmen of Maine, latah and miryachit are culture-specific hyperstartle syndromes with echolalia, echopraxia or automatic obedience; no consistent neurological abnormality or proven genetic cause has been established.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "lanska2017startle",
+        "bakker2013latah",
+        "omim244100"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Identification of a causal genetic variant or consistent structural/functional lesion",
+      "notes": "OMIM 244100 lists autosomal recessive inheritance from old pedigrees; modern reviews and epidemiology are inconclusive; sociocultural conditioning remains a leading hypothesis.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-102",
+      "track": "A",
+      "claim": "Nodding syndrome is a childhood epileptic encephalopathy in East Africa associated with Onchocerca volvulus (meta-analysis OR 8.8, 95% CI 4.8-15.9) but without O. volvulus DNA in cerebrospinal fluid; autoantibody, tau and Mansonella hypotheses remain unresolved and no specific cure is established.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "metanmo2024nodding",
+        "edridge2023nodding",
+        "spencer2023nodding"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Demonstration of a causal mechanism with a specific therapy",
+      "notes": "Can be disabling and sometimes fatal; epidemiological association is strong but contested as causation; a doxycycline trial showed no effect on autoantibodies or seizures.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-103",
+      "track": "A",
+      "claim": "Exploding head syndrome is characterized by painless loud noise or explosion sensations at the wake-sleep transition; its pathophysiology is unknown (brainstem, alpha-coactivation, serotonergic and calcium-channel hypotheses), prevalence estimates vary widely (about 2.5% to 52.7%) and management is reassurance and sleep hygiene.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "fortune2023ehs",
+        "statpearls2025ehs",
+        "sakellariou2020ehs"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A mechanism or biomarker with diagnostic specificity and response to targeted therapy",
+      "notes": "Evidence is mostly cross-sectional surveys and small case series; no RCTs.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-104",
+      "track": "A",
+      "claim": "Alice in Wonderland syndrome comprises micropsia/macropsia, metamorphopsia and body-size distortions; lifetime AIWS was reported by 16.5% of 808 adult migraine patients, EBV encephalitis is a classic childhood cause, and lesion-network mapping implicates the right extrastriate body area and inferior parietal cortex.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "mastria2016aiws",
+        "fitzek2024aiws",
+        "friedrich2024aiws"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A prospective study showing no association with migraine/infection or a different causal circuit",
+      "notes": "How migraine, EBV or inflammation transiently distorts size/body representation remains unresolved.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-105",
+      "track": "D",
+      "claim": "The 2026 Lanmaoa phylogenomic paper's abstract states 'six novel combinations', whereas the Results say 'five new combinations', the Discussion says 'three new combinations and four new species', and the taxonomy lists five comb. nov. descriptions.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "domnauer2026lanmaoa"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A revised version of record that corrects the abstract or taxonomy",
+      "notes": "Direct document check; internal counting inconsistency, not misconduct. Also note the abstract says four new species but only two are formally described (two undescribed).",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-106",
+      "track": "A",
+      "claim": "The closest known relative of Lanmaoa asiatica is a North American Lanmaoa species (often named as L. pallidorosea) with no documented reports of causing Lilliputian hallucinations.",
+      "grade": "C",
+      "status": "preliminary",
+      "sources": [
+        "nhmu2025lanmaoa",
+        "domnauer2026lanmaoa"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A DNA-confirmed North American relation producing the same compound or hallucination",
+      "notes": "NHMU says closest relative is common in North America; the Mycologia paper does not explicitly name a sister species in its accessible text; absence of reports is not evidence of inactivity.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-107",
+      "track": "E",
+      "claim": "In January 2026 the Saudi Food and Drug Authority approved Anktiva with BCG for BCG-unresponsive non-muscle-invasive bladder cancer with carcinoma in situ, and granted conditional/accelerated approval of Anktiva plus immune checkpoint inhibitors for metastatic NSCLC after progression on standard therapy; the NSCLC approval was the first anywhere in the world.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "sfdaAnktiva2026",
+        "immunitybioSfdaNSCLC2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "SFDA revision or withdrawal of the authorizations",
+      "notes": "SFDA announcement dated 2026-01-16; company press release dated 2026-01-14. SFDA states a confirmatory trial is required for the NSCLC indication. Company called it the first approval of ANKTIVA for NSCLC and the first subcutaneous approval.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-01-31",
+      "tiers": [
+        "regulator",
+        "sponsor"
+      ],
+      "tier_label": "REGULATOR + SPONSOR",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-108",
+      "track": "E",
+      "claim": "As of December 2026 the US FDA's approvals of Anktiva cover only BCG-unresponsive non-muscle-invasive bladder cancer: initial approval on 2024-04-22 for CIS with or without papillary tumors, expanded on 2026-10-14 to high-grade papillary-only tumors; the FDA has not approved Anktiva for non-small cell lung cancer.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "fdaAnktiva2024",
+        "fdaAnktiva2026expand",
+        "fdaWarningAnktiva2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "An FDA approval notice for an NSCLC indication",
+      "notes": "US label remains a bladder-cancer label. FDA's March 2026 warning letter states Anktiva is not approved for lung cancer after checkpoint-inhibitor failure, for all cancers, or for prevention; the company's 2026 disclosures list NSCLC as pipeline/planned discussions.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-01-31",
+      "tiers": [
+        "regulator"
+      ],
+      "tier_label": "REGULATOR",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-109",
+      "track": "E",
+      "claim": "In the single-arm QUILT-3.032 trial (n=77), Anktiva plus BCG produced a complete response rate of 62% (95% CI 51-73) in BCG-unresponsive NMIBC with CIS; 58% of responders had duration at least 12 months and 40% at least 24 months, and the trial had no comparator arm.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "fdaAnktiva2024",
+        "fdaAnktivaLabel2024",
+        "fdaWarningAnktiva2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Randomized comparative data showing materially different durability",
+      "notes": "Single-arm design; FDA warning letter notes the papillary component was resected before treatment so only the CIS effect could be directly observed, and that single-arm DFS is uninterpretable.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "regulator"
+      ],
+      "tier_label": "REGULATOR",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-110",
+      "track": "E",
+      "claim": "The KSA Anktiva label states the NSCLC indication was approved under accelerated approval based on an increase in absolute lymphocyte count associated with overall survival in a single-arm study, that continued approval may depend on confirmatory trials, and that there is insufficient evidence of benefit when baseline ALC is below 1.0 x 10^3/microlitre.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "ksaAnktivaLung2026",
+        "sfdaAnktiva2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A revised KSA Summary of Product Characteristics removing or changing these statements",
+      "notes": "Direct quotes from KSA SmPC reproduced on manufacturer HCP site (Dec 2026): accelerated approval may be contingent on verification of clinical benefit; experience limited to baseline ALC >=1.0 x 10^3/microlitre maintained on treatment; site separately says 1.0 is the study analysis threshold, not a formal label restriction.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-01-31",
+      "tiers": [
+        "regulator",
+        "sponsor"
+      ],
+      "tier_label": "REGULATOR + SPONSOR",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-111",
+      "track": "E",
+      "claim": "QUILT-3.055 was a single-arm, open-label phase 2b study of Anktiva plus the same checkpoint inhibitor in 86 patients with second- or later-line NSCLC who had progressed on checkpoint inhibition; median overall survival was 14.1 months (95% CI 11.7-17.4), with 57% alive at 12 months and 34% at 18 months.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "wrangle2024jto",
+        "immunitybioWclc2024"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A peer-reviewed full report or randomized trial with materially different survival",
+      "notes": "Conference abstract and company release; descriptive single-arm data. KSA label analysis uses N=79 and reports median OS 14.6 months (95% CI 12.0-19.5).",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "sponsor"
+      ],
+      "tier_label": "SPONSOR-ONLY",
+      "sponsor_only": true,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-112",
+      "track": "E",
+      "claim": "In the 86-patient QUILT-3.055 NSCLC cohort, the most common any-grade adverse events were injection-site reaction (91%), fatigue (53%) and chills (42%); grade 3 or higher adverse events occurred in 41% (35/86) with no individual category above 10%, and 13% discontinued study drug because of adverse events.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "wrangle2024jto"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A peer-reviewed full report with materially different adverse-event rates",
+      "notes": "Conference abstract, single-arm, no control arm. KSA label also tabulates NAI-related adverse reactions from QUILT-3.055 (n=147): injection-site reactions 86%, chills 45%, fatigue 32%.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "sponsor"
+      ],
+      "tier_label": "SPONSOR-ONLY",
+      "sponsor_only": true,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-113",
+      "track": "E",
+      "claim": "The KSA SmPC table reports that in QUILT-3.055 NSCLC patients with on-treatment ALC at least 1000/microlitre (N=61) median overall survival was 16.2 months versus 11.8 months for ALC below 1000 (N=18; HR 0.52, 95% CI 0.28-0.97, p=0.0369); this compares groups defined by an on-treatment characteristic in a single-arm study and does not establish that ALC restoration causes the survival difference.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "ksaAnktivaLung2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Randomized mediation analysis demonstrating that ALC change accounts for the survival benefit",
+      "notes": "Company HCP page itself labels it an association rather than causation; on-treatment responder analyses are susceptible to time-dependent and selection bias. 77% (61/79) restored or maintained ALC >=1000.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "sponsor"
+      ],
+      "tier_label": "SPONSOR-ONLY",
+      "sponsor_only": true,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-114",
+      "track": "E",
+      "claim": "A company HCP analysis of QUILT-3.055 reports that patients with baseline ALC at least 1200 and sustained mean on-treatment ALC above 1500 (N=44) had median OS 21.1 versus 11.5 months (HR 0.33, p=0.0009), but the company itself labels this exploratory post hoc, not in the label, with no multiplicity adjustment.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "ksaAnktivaLung2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Prospective randomized confirmation of the subgroup effect",
+      "notes": "Subgroup selected on baseline and on-treatment ALC; high risk of attrition/immortal-time and multiplicity inflation; not a basis for the approved label.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "sponsor"
+      ],
+      "tier_label": "SPONSOR-ONLY",
+      "sponsor_only": true,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-115",
+      "track": "E",
+      "claim": "ImmunityBio compares QUILT-3.055 median OS of about 14 months with historical control figures of 6.1 months (Freeman et al., 2020) and 7.5 months (Brueckl et al., 2021), but these are cross-trial historical comparisons without a concurrent randomized control arm.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "immunitybio10k2026",
+        "ksaAnktivaLung2026",
+        "wrangle2024jto"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A randomized trial showing no overall-survival benefit versus an appropriate control",
+      "notes": "Historical controls differ in era, eligibility, subsequent therapy and supportive care; the company's own 10-K identifies them as published historical comparators. QUILT-3.055 is single-arm by design.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "sponsor"
+      ],
+      "tier_label": "SPONSOR-ONLY",
+      "sponsor_only": true,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-116",
+      "track": "E",
+      "claim": "ClinicalTrials.gov lists the randomized phase 3 first-line NSCLC trial QUILT-2.023 (NCT03520686) as terminated with 102 participants enrolled and primary completion on 2025-10-13, and no results were posted as of December 2026; the company said enrollment closed early after changes in the first-line NSCLC treatment landscape.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "ctgovQuilt2023",
+        "arcaQuilt2023",
+        "immunitybioJan2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Posted results or a registry update documenting a different reason for termination",
+      "notes": "Registry update May 2026 says data will be entered within one year of primary completion; Arca tracker flagged no results 14 months after primary completion. Company statement appears in 2026-01-13 release.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-01-31",
+      "contradicts": [
+        "CLM-117"
+      ],
+      "tiers": [
+        "registry",
+        "sponsor",
+        "third_party"
+      ],
+      "tier_label": "REGISTRY + SPONSOR + THIRD_PARTY",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-117",
+      "track": "E",
+      "claim": "A June 2026 ASCO abstract described QUILT-2.023 as ongoing and reported an unblinded exploratory analysis of 98 enrolled subjects: Cohort A (N=63) showed sustained ALC increase (p=0.0065) and in PD-L1 TPS at least 50% (N=45) median PFS 7.0 versus 2.2 months (HR 0.40, 95% CI 0.17-0.94, p=0.0298); pooled chemotherapy-immunotherapy cohorts (N=36) had median OS 34.7 versus 20.2 months (HR 0.38, 95% CI 0.15-0.98, p=0.0394).",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "asco2026quilt2023"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A full peer-reviewed publication or regulatory review showing different results",
+      "notes": "Conference abstract funded by ImmunityBio; exploratory analysis of small subgroups (N=45 and N=36), nominal p-values, no multiplicity control stated. The abstract's ongoing description conflicts with the registry's terminated status.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-01-31",
+      "contradicts": [
+        "CLM-116"
+      ],
+      "tiers": [
+        "sponsor"
+      ],
+      "tier_label": "SPONSOR-ONLY",
+      "sponsor_only": true,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-118",
+      "track": "E",
+      "claim": "ResQ201A-NSCLC (NCT06745908) is a randomized, open-label phase 3 trial of Anktiva plus tislelizumab and docetaxel induction followed by Anktiva plus tislelizumab maintenance versus docetaxel monotherapy in advanced or metastatic NSCLC with acquired checkpoint-inhibitor resistance; primary endpoint overall survival, start October 2025, estimated primary completion September 2028.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "ctgovResq201a",
+        "asco2026resq"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A protocol amendment changing the design or primary endpoint",
+      "notes": "Registry lists estimated enrollment 507 while the ASCO abstract and company annual report describe 462 randomized 2:1; registry status recruiting. No randomized readout is available as of 2026-12-26.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-01-31",
+      "tiers": [
+        "registry",
+        "sponsor"
+      ],
+      "tier_label": "REGISTRY + SPONSOR",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-119",
+      "track": "E",
+      "claim": "The ResQ201A confirmatory trial does not directly test the chemotherapy-free KSA-approved regimen of Anktiva plus a checkpoint inhibitor after progression: its experimental arm adds docetaxel during induction and its control arm is docetaxel monotherapy rather than a checkpoint inhibitor alone.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "ksaAnktivaLung2026",
+        "ctgovResq201a",
+        "asco2026resq"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "A separate confirmatory trial randomizing Anktiva plus checkpoint inhibitor against checkpoint inhibitor alone in the same population",
+      "notes": "Design mismatch means a positive ResQ201A could support the class without directly confirming the exact KSA label regimen. Confirmatory evidence expected only after 2028.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-01-31",
+      "tiers": [
+        "registry",
+        "sponsor"
+      ],
+      "tier_label": "REGISTRY + SPONSOR",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-120",
+      "track": "C",
+      "claim": "On 2026-03-13 the FDA's Office of Prescription Drug Promotion issued a warning letter to ImmunityBio (MARCS-CMS 725468) determining that a TV advertisement and a podcast featuring Patrick Soon-Shiong were false or misleading and misbranded Anktiva, citing claims that it is a cancer vaccine, can treat all cancers, is on the path to curing cancer, can prevent cancer after radiation exposure, and can be given as a 'single jab' or subcutaneously.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "fdaWarningAnktiva2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "FDA withdrawal or revision of the warning letter",
+      "notes": "Regulatory misbranding determination; not a finding of research misconduct or fraud and not an integrity-register case. US label is intravesical only and Anktiva is not approved for lung cancer or prevention.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-01-31",
+      "tiers": [
+        "regulator"
+      ],
+      "tier_label": "REGULATOR",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-121",
+      "track": "C",
+      "claim": "The FDA warning letter states that QUILT-3.032 was a single-arm study with no comparator, making reported disease-free survival uninterpretable; that the Anktiva monotherapy cohort (Cohort C) was stopped early for futility; and that Anktiva is not a vaccine and no data support prevention in people exposed to radiation.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "fdaWarningAnktiva2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "FDA withdrawal or revision of the warning letter, or randomized data refuting it",
+      "notes": "These are FDA's own stated conclusions in the letter. They do not imply the approved Anktiva-plus-BCG combination is ineffective for its approved NMIBC CIS indication.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-01-31",
+      "tiers": [
+        "regulator"
+      ],
+      "tier_label": "REGULATOR",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-122",
+      "track": "E",
+      "claim": "The FDA's May 9, 2023 complete response letter for Anktiva BLA 761336 related to deficiencies in the pre-license inspection of third-party contract manufacturing organizations and chemistry/manufacturing/assay issues, and the FDA did not request new preclinical studies or phase 3 efficacy trials; after resubmission the FDA approved the application on 2024-04-22.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "reutersAnktivaCRL2023",
+        "fdaAnktivaReview2024",
+        "fdaAnktiva2024"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "FDA documents showing the 2023 letter was based on clinical futility",
+      "notes": "Distinguishes a manufacturing/CMC hold from an efficacy rejection. FDA's multidiscipline review documents the CRL and resubmission; approval followed in April 2024.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "independent_press",
+        "regulator"
+      ],
+      "tier_label": "INDEPENDENT_PRESS + REGULATOR",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-123",
+      "track": "E",
+      "claim": "Anktiva's active ingredient, nogapendekin alfa inbakicept-pmln (N-803), is an IL-15 receptor agonist built from IL-15N72D and a dimeric IL-15Ralpha sushi-domain/human IgG1 Fc fusion; it expands and activates NK cells, CD8+ T cells and memory T cells without expanding immunosuppressive Treg cells.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "fdaAnktivaReview2024",
+        "fdaAnktivaLabel2024"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent mechanistic data showing Treg expansion or a different primary target",
+      "notes": "Mechanism from FDA review and label. Anktiva is not a cancer vaccine; FDA warning letter says no data support prevention in radiation-exposed people.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "regulator"
+      ],
+      "tier_label": "REGULATOR",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-124",
+      "track": "C",
+      "claim": "The March 2026 FDA warning letter followed earlier untitled letters to Altor BioScience dated 2025-09-09 and 2026-01-07 about similar promotional presentations of Anktiva and states that the podcast was not submitted under Form FDA 2253 as required.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "fdaWarningAnktiva2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "FDA withdrawal or revision of the warning letter",
+      "notes": "Letter records repeated promotional-compliance concerns over the same type of efficacy claims. Regulatory compliance issue, not a research-misconduct adjudication.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-01-31",
+      "tiers": [
+        "regulator"
+      ],
+      "tier_label": "REGULATOR",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-125",
+      "track": "C",
+      "claim": "Anktiva is a cancer vaccine.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "fdaWarningAnktiva2026",
+        "fdaAnktivaReview2024"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Regulatory or independent mechanistic evidence that Anktiva is a vaccine",
+      "notes": "FDA warning letter (2026-03-13) states Anktiva is not a vaccine; mechanism is IL-15 receptor agonism, not antigen-specific immunization.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "contradicts": [
+        "CLM-121"
+      ],
+      "tiers": [
+        "regulator"
+      ],
+      "tier_label": "REGULATOR",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-126",
+      "track": "C",
+      "claim": "Anktiva is approved for, or has been shown to treat, all cancers.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "fdaWarningAnktiva2026",
+        "fdaAnktiva2024",
+        "fdaAnktiva2026expand"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Regulatory approval or randomized evidence supporting Anktiva in all cancers",
+      "notes": "US FDA approvals are limited to BCG-unresponsive NMIBC (CIS with or without papillary tumors; 2026 expansion adds papillary-only disease). FDA warning letter calls the all-cancers claim misleading.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "contradicts": [
+        "CLM-108"
+      ],
+      "tiers": [
+        "regulator"
+      ],
+      "tier_label": "REGULATOR",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-127",
+      "track": "C",
+      "claim": "Anktiva has been shown to prevent cancer in people exposed to radiation.",
+      "grade": "F",
+      "status": "refuted",
+      "sources": [
+        "fdaWarningAnktiva2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Controlled evidence showing cancer prevention in radiation-exposed people",
+      "notes": "FDA warning letter states no data support a preventive effect in patients without cancer, including those exposed to radiation; Anktiva is not a vaccine.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "contradicts": [
+        "CLM-121"
+      ],
+      "tiers": [
+        "regulator"
+      ],
+      "tier_label": "REGULATOR",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-128",
+      "track": "E",
+      "claim": "On 2026-12-01 Google DeepMind released CellGemma, an open biological foundation model (Apache 2.0) built on Gemma 4 E4B (8B total, 4.5B effective parameters) and trained on more than 564 million single-cell profiles/500 billion tokens to predict transcriptional responses to small-molecule, cytokine, CRISPR and clinical perturbations.",
+      "grade": "C",
+      "status": "preliminary",
+      "sources": [
+        "cellgemmaReport2026",
+        "cellgemmaBlog2026",
+        "cellgemmaModelCard2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Model release, license, architecture or training-data correction showing materially different facts.",
+      "notes": "Technical report/preprint, not peer reviewed; model card lists 8B total/4.5B effective parameters. Google says a single modern workstation GPU can run large virtual screens.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-129",
+      "track": "E",
+      "claim": "In the authors' own evaluation across 32 held-out settings, CellGemma recovered 48.9% of achievable biological signal (Pearson delta) versus 32.7% for a mean-shift baseline and 30.8% for the best published broad-coverage model (TxPert); CellGemma exceeded the baseline in all 32 settings while all seven published learned/foundation models averaged below it.",
+      "grade": "C",
+      "status": "preliminary",
+      "sources": [
+        "cellgemmaReport2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent replication or corrected evaluation failing to reproduce the baseline comparison.",
+      "notes": "Self-reported benchmark; normalized recovery is not accuracy; some per-setting margins are small. A summary-statistic baseline (Rhaister) exceeded mean shift on a subset of settings. No independent replication located as of 2026-12-26.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-130",
+      "track": "E",
+      "claim": "In CellGemma's prospective wet-lab test, virtual screens of 19,880 genes and 15,000 compounds across three GPNMB-low/negative thyroid carcinoma cell lines (B-CPAP, IHH-4, TPC-1) prioritized five compounds; three raised surface GPNMB in at least one line: NVP-BHG712 in all three, marimastat and DMH-1 only in B-CPAP, while tesaglitazar and TGX-221 had no discernible effect.",
+      "grade": "C",
+      "status": "preliminary",
+      "sources": [
+        "cellgemmaReport2026",
+        "cellgemmaBlog2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent replication showing different compound effects or no GPNMB increase.",
+      "notes": "In vitro cell-line experiment; effects varied by line; five compounds tested prospectively from top-ranked candidates; no animals or patients.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-131",
+      "track": "E",
+      "claim": "In co-culture assays, 48-hour pretreatment of thyroid carcinoma cells with NVP-BHG712 followed by washout enhanced GPNMB CAR T-cell killing in B-CPAP and IHH-4 but not TPC-1, which remained refractory despite increased surface GPNMB; effects varied by cell line and were tested with CAR T cells from two healthy donors.",
+      "grade": "C",
+      "status": "preliminary",
+      "sources": [
+        "cellgemmaReport2026",
+        "cellgemmaBlog2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent replication or clinical data failing to reproduce the enhancement.",
+      "notes": "B-CPAP tumor area 8.8% vs 80.5% vehicle; IHH-4 62.0%; TPC-1 refractory; in vitro only. Company blog says pretreated tumor cells were eliminated; preprint captions do not use that wording.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-132",
+      "track": "E",
+      "claim": "The video's claim that pretreated thyroid cancer cells were 'wiped out within 48 hours' conflates the 48-hour drug pretreatment with the killing timecourse: the preprint describes 48 hours of drug pretreatment, washout, CAR T-cell addition and live-cell imaging over 72 hours, with clearance reported in B-CPAP and IHH-4 but not TPC-1.",
+      "grade": "C",
+      "status": "preliminary",
+      "sources": [
+        "cellgemmaReport2026",
+        "cellgemmaBlog2026",
+        "lufkinCellGemma2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Protocol correction showing clearance occurred within 48 hours of CAR T addition.",
+      "notes": "Preprint figure captions report tumor area about 49 hours after CAR T addition and 72-hour imaging. Video description and narration compress this to 'within 48 hours'.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-133",
+      "track": "E",
+      "claim": "The CellGemma technical report is a preprint/technical report, not peer-reviewed, its benchmarks were run by the authors, and its model card states it is for research only and not for clinical diagnosis, patient care or medical decision-making; predictions require independent laboratory validation.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "cellgemmaReport2026",
+        "cellgemmaModelCard2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Peer-reviewed publication and regulatory clearance for clinical use.",
+      "notes": "bioRxiv version posted 2026-12-07; no independent replication located as of 2026-12-26; model card says Not for Clinical Use.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-134",
+      "track": "E",
+      "claim": "All CellGemma experimental validation was in cultured human thyroid carcinoma cell lines and in vitro CAR T co-cultures; no animal or human efficacy/safety data were reported, and normal-tissue effects of the candidate compounds were not established.",
+      "grade": "C",
+      "status": "preliminary",
+      "sources": [
+        "cellgemmaReport2026",
+        "cellgemmaBlog2026",
+        "lufkinCellGemma2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Peer-reviewed in vivo or clinical data establishing efficacy and safety.",
+      "notes": "Dish-to-body gap; authors call it proof of concept; video itself notes results came from lab-grown cancer cells, not animals or patients.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-135",
+      "track": "E",
+      "claim": "An earlier Google/Yale AI model, C2S-Scale 27B (2025), predicted that silmitasertib plus low-dose interferon would boost antigen presentation only in an immune-context-positive setting; laboratory tests in human neuroendocrine cell models unseen in training reported roughly a 50% increase in antigen presentation in vitro.",
+      "grade": "C",
+      "status": "preliminary",
+      "sources": [
+        "c2sScaleBlog2025",
+        "c2sScalePaper2025"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent replication failing to reproduce the contextual antigen-presentation increase.",
+      "notes": "Not a clinical result; combination tested in vitro; silmitasertib alone had no effect in those experiments.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-136",
+      "track": "E",
+      "claim": "The 2026 Arc Virtual Cell Challenge evaluated predictions of responses to 300 CRISPRi knockdowns in three held-out cell lines with 805 teams making final entries; Illumina's BioInsight AI Lab won with CellularAI at 0.4399 on a scale where 0 is the cell-context mean and 1 is an independent replicate, covering 44% of the distance, and Arc states that number is not accuracy.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "arcVirtualCell2026",
+        "arcVirtualCellX2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Arc correction of score or benchmark design.",
+      "notes": "Second and third places were FlowState (0.3348) and Xaira's X-team (0.3263); six metrics averaged; Arc says individual metrics vary widely; 805 teams made final entries per Arc announcement.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-137",
+      "track": "E",
+      "claim": "Arc's 2026 winner used a modular statistical-transfer pipeline (CellularAI) that meta-analyzed measured knockdown responses from other cell lines and adapted them to the new lines, rather than an end-to-end large foundation model; Arc highlighted data harmonization and reference transfer.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "arcVirtualCell2026",
+        "arcVirtualCellX2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Independent code review or Arc correction showing the winning entry was an end-to-end foundation model.",
+      "notes": "Does not imply foundation models cannot work; CellGemma and others remain under evaluation.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-138",
+      "track": "E",
+      "claim": "Isomorphic Labs announced a $5 billion Series C on 2026-11-17, after a $2.1 billion Series B in May 2026; as of mid-December 2026 it had not announced a first clinical trial date or reported a drug dosed in humans, and Hassabis declined in November to give a new trial timeline after earlier targets of end-2025 and end-2026 slipped.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "isomorphicSeriesC2026",
+        "techcrunchIsomorphic2026",
+        "reuters2026",
+        "lifeSciDaily2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Company or trial-registry announcement that a first-in-human trial started or a dated regulatory filing.",
+      "notes": "Extends prior refuted claim CLM-062; funding is not evidence of clinical efficacy; Series C release names no drug candidate or trial start date.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-01-31",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-139",
+      "track": "E",
+      "claim": "A virtual-cell model prediction validated only in cultured cell lines is a preclinical hypothesis, not evidence of clinical efficacy or safety; CellGemma's own model card prohibits clinical use and requires independent laboratory validation of all predictions.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "cellgemmaModelCard2026",
+        "cellgemmaReport2026"
+      ],
+      "date_added": "2026-12-26",
+      "falsifier": "Regulatory approval of a clinical decision or efficacy claim based on virtual-cell prediction alone, or removal of the restriction.",
+      "notes": "Policy boundary for this ledger: virtual-cell and in-vitro results stay in non-clinical Track E; no clinical efficacy grades from computational results.",
+      "as_of": "2026-12-26",
+      "recheck_by": "2027-03-26",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    }
+  ],
+  "edges": [
+    {
+      "source": "CLM-116",
+      "target": "CLM-117",
+      "kind": "contradicts"
+    },
+    {
+      "source": "CLM-117",
+      "target": "CLM-116",
+      "kind": "contradicts"
+    },
+    {
+      "source": "CLM-125",
+      "target": "CLM-121",
+      "kind": "contradicts"
+    },
+    {
+      "source": "CLM-126",
+      "target": "CLM-108",
+      "kind": "contradicts"
+    },
+    {
+      "source": "CLM-127",
+      "target": "CLM-121",
+      "kind": "contradicts"
+    }
+  ]
+}
