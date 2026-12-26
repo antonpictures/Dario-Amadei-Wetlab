@@ -25,6 +25,9 @@ interventions, no vector construction, no dosing protocols.
       concept, benchmark baseline, Arc challenge, Isomorphic timeline
       (2026-12-26; 12 graded claims; all non-clinical Track E; no new
       misconduct cases)
+- [x] Track A: "Where is the backup copy of the epigenome?" — evidence,
+      candidate storage sites, post-mitotic OSK clue, falsifiable tests
+      (2026-12-26; 10 graded claims CLM-140–149; CLM-044 still D/unverified)
 
 ## Phase 2 — Track C: contamination & transparency (Q1 2027)
 
