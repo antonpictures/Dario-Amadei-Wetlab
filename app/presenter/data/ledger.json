@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "Dario Amadei's Wetlab — Evidence Presenter export",
-    "generated_at": "2026-12-26",
-    "claims": 150,
+    "generated_at": "2026-12-31",
+    "claims": 185,
     "integrity_cases": 26,
-    "sources": 236,
+    "sources": 272,
     "mapped_source_tiers": 18,
-    "monitored_claims": 33,
+    "monitored_claims": 51,
     "overdue_claims": 0
   },
   "source_tiers": {
@@ -3598,6 +3598,851 @@
       "stale": false,
       "has_recheck_window": false,
       "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-151",
+      "track": "A",
+      "claim": "The 2026 Cell study on Turritopsis dohrnii reverse development (Grigorenko et al., Cell 189(25):7994–8015.e12, published 2026-12-10, DOI 10.1016/j.cell.2026.10.048) was led by Evgeny Rogaev's group at Sirius University of Science and Technology in Russia with co-authors from UMass Chan Medical School (USA) and the University of Salento (Italy), using T. dohrnii maintained in the laboratory for eight years.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "grigorenko2026cell",
+        "eurekAlertJellyfish2026",
+        "natureNewsJellyfish2026"
+      ],
+      "date_added": "2026-12-27",
+      "falsifier": "Author and affiliation records showing a different lead institution, country, or lab-culture duration.",
+      "notes": "The video's 'Russia's December 2026 scientific breakthrough' is accurate as shorthand for a Russian-led international study, not a Russia-only effort. Funding noted by Cell Press includes the G. Harold and Leila Y. Mathers Foundation.",
+      "as_of": "2026-12-27",
+      "recheck_by": "2027-06-27",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-152",
+      "track": "A",
+      "claim": "In the 2026 Cell study, adult T. dohrnii medusae reversed development to juvenile polyp colonies through three intermediate forms not seen in normal development (4-leaf, bubble, cyst), with complete reversal reported to take about two days to one week depending on the trigger and animal.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "grigorenko2026cell",
+        "eurekAlertJellyfish2026",
+        "natureNewsJellyfish2026"
+      ],
+      "date_added": "2026-12-27",
+      "falsifier": "Independent failure to observe full medusa-to-polyp reversal, or a timeline outside the reported two-day-to-one-week range.",
+      "notes": "The video's 'as little as 48 hours' matches the lower bound of the reported two-day-to-one-week window ('as little as two days' in coverage). It is not a uniform 48-hour timeline: cyst-stage formation and first polyps occupy different points in that window, and some lab-reared jellyfish reversed spontaneously.",
+      "as_of": "2026-12-27",
+      "recheck_by": "2027-06-27",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-153",
+      "track": "A",
+      "claim": "The 2026 Cell study reported that reverse development in T. dohrnii could be induced experimentally by inhibiting RAS signaling (particularly the PI3K/AKT branch), by the HDAC inhibitor and chromatin modifier SAHA (vorinostat), or by heat shock in wild-caught animals.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "grigorenko2026cell",
+        "eurekAlertJellyfish2026",
+        "natureNewsJellyfish2026"
+      ],
+      "date_added": "2026-12-27",
+      "falsifier": "Independent failure to reproduce chemical or heat-shock induction of reverse development in T. dohrnii.",
+      "notes": "Chemical-genetic experiments in a single cnidarian species. SAHA is an approved oncology HDAC inhibitor and RAS/PI3K inhibitors are cancer drugs, but this does not establish anti-aging use or safety (see CLM-157).",
+      "as_of": "2026-12-27",
+      "recheck_by": "2027-06-27",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-154",
+      "track": "A",
+      "claim": "Single-nucleus transcriptomics in the 2026 Cell study indicated that during reverse development, differentiated somatic cells (including muscle, neuronal and mucous cells) transit through intermediate cell states not observed in the adult, a process the authors named 'reverse organismal transmorphosis' (ROT), while some i-cells/stem cells persist; total cell number fell roughly eightfold by the cyst stage.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "grigorenko2026cell",
+        "eurekAlertJellyfish2026",
+        "natureNewsJellyfish2026"
+      ],
+      "date_added": "2026-12-27",
+      "falsifier": "Independent replication failing to observe somatic-cell fate conversion, intermediate cell states, or the reported cell-count decline.",
+      "notes": "Authors' terminology; apoptosis and autophagy markers accompany tissue remodeling. Single peer-reviewed study, not yet independently replicated.",
+      "as_of": "2026-12-27",
+      "recheck_by": "2027-06-27",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-155",
+      "track": "A",
+      "claim": "The 2026 Cell study associated T. dohrnii reverse development with expanded RAS GTPase and Wnt11 gene families, rolling-circle transposon repeats, strong upregulation of transcription factor NFI, and activation of conserved FoxO signaling.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "grigorenko2026cell",
+        "eurekAlertJellyfish2026"
+      ],
+      "date_added": "2026-12-27",
+      "falsifier": "Independent genomic or functional work showing these expansions or pathway changes are not required for, or not linked to, reverse development.",
+      "notes": "Genomic association and expression/correlation evidence; FoxO activation also overlapped with RAS/PI3K inhibition. Functional requirement of every candidate element was not established.",
+      "as_of": "2026-12-27",
+      "recheck_by": "2027-06-27",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-156",
+      "track": "A",
+      "claim": "Core signaling components implicated in T. dohrnii reverse development—RAS, PI3K/AKT, FoxO, NFI-family transcription factors, and HDAC-dependent chromatin remodeling—are evolutionarily conserved and present in humans.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "grigorenko2026cell",
+        "eurekAlertJellyfish2026"
+      ],
+      "date_added": "2026-12-27",
+      "falsifier": "Evidence that these pathway components are absent in humans or not homologous to the jellyfish machinery.",
+      "notes": "Conservation of components does not show that analogous manipulation can reverse human aging. In humans RAS is a major oncogenic driver, FoxO/PI3K/AKT are central metabolic and cancer pathways, and HDAC inhibitors such as vorinostat are approved oncology drugs with significant toxicity.",
+      "as_of": "2026-12-27",
+      "recheck_by": "2027-06-27",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-157",
+      "track": "A",
+      "claim": "The 2026 jellyfish findings demonstrate that inhibiting RAS/PI3K or HDAC signaling can reverse human aging, regenerate aging human organs, or dramatically extend human lifespan.",
+      "grade": "D",
+      "status": "unverified",
+      "sources": [
+        "grigorenko2026cell",
+        "eurekAlertJellyfish2026",
+        "natureNewsJellyfish2026"
+      ],
+      "date_added": "2026-12-27",
+      "falsifier": "A controlled mammalian or human study showing that such modulation reverses organismal aging or extends lifespan without unacceptable toxicity.",
+      "notes": "The primary study is in a cnidarian; its authors write only that the work 'may offer hints for aging reversal.' No vertebrate or human efficacy data; the video frames these outcomes as open questions, not demonstrated results.",
+      "as_of": "2026-12-27",
+      "recheck_by": "2027-06-27",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-158",
+      "track": "A",
+      "claim": "Gill et al. (eLife, 2022) reported that maturation-phase transient reprogramming (MPTR; 13 days of Yamanaka-factor expression followed by withdrawal) reduced transcriptomic and DNA-methylation age estimates by roughly 30 years in human dermal fibroblasts from middle-aged donors in vitro while cells reacquired fibroblast identity and produced more youthful collagen levels.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "gill2022",
+        "babraham2022"
+      ],
+      "date_added": "2026-12-27",
+      "falsifier": "Independent replication failing to reproduce the epigenetic/transcriptomic age reversal or the functional collagen/migration changes.",
+      "notes": "Three middle-aged donors, in vitro proof of concept; clocks are statistical proxies (see CLM-010); no in-vivo or human efficacy/safety data; delivery and teratoma risk unresolved. The video's 'reversed certain aging markers in human skin cells by 30 years' is accurate if 'markers' and the dish context are retained.",
+      "as_of": "2026-12-27",
+      "recheck_by": "2027-06-27",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-159",
+      "track": "A",
+      "claim": "The eLife 2022 '30 years younger' skin-cell result has not been translated into an approved or proven in-human anti-aging therapy; it remains an in-vitro fibroblast proof of concept.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "gill2022",
+        "babraham2022"
+      ],
+      "date_added": "2026-12-27",
+      "falsifier": "A published controlled human trial showing tissue-level or organismal rejuvenation from MPTR or an equivalent protocol.",
+      "notes": "No human or animal efficacy data in the 2022 report; clock-based estimates are surrogate endpoints (CLM-010). Distinct from the mouse OSK vision study already graded A at CLM-002.",
+      "as_of": "2026-12-27",
+      "recheck_by": "2027-06-27",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-160",
+      "track": "A",
+      "claim": "Pascual-Torner et al. (PNAS, 2022) assembled the genomes of T. dohrnii and T. rubra and reported variants and expansions in genes related to DNA repair, telomere maintenance, redox environment, stem-cell populations and intercellular communication, plus silencing of polycomb repressive complex 2 targets and activation of pluripotency targets during life-cycle reversal, as candidate features of T. dohrnii's biological immortality.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "pascualTorner2022",
+        "pnasCorrection2023species",
+        "pnasCorrection2023coi"
+      ],
+      "date_added": "2026-12-27",
+      "falsifier": "Independent reanalysis showing the reported assemblies or gene expansions are artifacts or not associated with life-cycle reversal.",
+      "notes": "Peer-reviewed genome/transcriptome study with two 2023 corrections: one added species-ID (16S) data, one disclosed editor competing interests. Candidate mechanisms are not independently validated; see CLM-161 on the T. rubra premise.",
+      "as_of": "2026-12-27",
+      "recheck_by": "2027-06-27",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-161",
+      "track": "A",
+      "claim": "The premise that T. rubra cannot rejuvenate after reproduction, used in the 2022 PNAS comparative-genomics study, is disputed: Miglietta (2023) argued that T. rubra can rejuvenate before and after reproduction at lower rates, while the authors replied with a 53-medusa damage trial reporting no reversals and 74% degeneration by day 50.",
+      "grade": "B",
+      "status": "contested",
+      "sources": [
+        "pascualTorner2022",
+        "miglietta2023",
+        "pascualTornerReply2023"
+      ],
+      "date_added": "2026-12-27",
+      "falsifier": "Controlled comparative reversal assays resolving post-reproductive rejuvenation capacity in both species.",
+      "notes": "Published scientific debate with primary evidence in tension; do not treat the 'mortal vs immortal' genomic contrast as settled.",
+      "as_of": "2026-12-27",
+      "recheck_by": "2027-06-27",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-162",
+      "track": "A",
+      "claim": "No peer-reviewed study has demonstrated a safe intervention that halts or reverses human organismal aging or confers biological immortality; human immortality remains hypothetical.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "grigorenko2026cell",
+        "gill2022",
+        "lu2020"
+      ],
+      "date_added": "2026-12-27",
+      "falsifier": "A peer-reviewed controlled human study demonstrating halted or reversed organismal aging or indefinite lifespan.",
+      "notes": "The video itself says human immortality remains hypothetical. Existing ledger evidence is limited to animal/in-vitro reprogramming and surrogate endpoints (CLM-002, CLM-008, CLM-010, CLM-158).",
+      "as_of": "2026-12-27",
+      "recheck_by": "2027-06-27",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-163",
+      "track": "A",
+      "claim": "The video's framing of 'dangers of human immortality' and a 'disturbing relationship between eternal life and human consciousness' is a speculative bioethics/philosophy claim, not an empirically tested scientific finding.",
+      "grade": "D",
+      "status": "unverified",
+      "sources": [
+        "jellyfishVideo2026"
+      ],
+      "date_added": "2026-12-27",
+      "falsifier": "An operationalized, peer-reviewed empirical study testing the claimed relationship between immortality and consciousness.",
+      "notes": "S6 description only; treated as a value question, not evidence. No scientific claim to grade beyond noting the absence of empirical support.",
+      "as_of": "2026-12-27",
+      "recheck_by": "2027-06-27",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-164",
+      "track": "A",
+      "claim": "Whole-genome sequencing of 78 Icelandic parent-offspring trios (Kong et al., Nature 2012) found 4,933 de novo mutations (average 63.2 per trio) and an increase of 2.01 de novo mutations per year of the father's age at conception (SE 0.17; P = 3.6 x 10^-19); after accounting for Poisson variation, father's age explained nearly all remaining variation in de novo mutation counts.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "kong2012"
+      ],
+      "date_added": "2026-12-31",
+      "falsifier": "A reanalysis of larger trio cohorts failing to reproduce a paternal age effect of this magnitude.",
+      "notes": "Mean paternal age was 29.7 and the average de novo rate was stated as 1.20 x 10^-8 per nucleotide per generation. In the 5 trios where parent of origin was phased, average paternal and maternal counts were 55.4 and 14.2 (ratio ~3.9:1). An exponential model estimated paternal mutations double every 16.5 years (4.28% per year). 76 of 78 fathers were aged 18-40.5, so the slope at older ages was extrapolated; the authors called for more data at the upper age range.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-165",
+      "track": "A",
+      "claim": "Whole-genome sequencing of 1,548 Icelandic trios (Jonsson et al., Nature 2017) identified 108,778 de novo mutations, phased the parent of origin of 42,961, and found an increase of 1.51 de novo mutations per year of the father's age (95% CI 1.45-1.57) versus 0.37 per year of the mother's age (95% CI 0.32-0.43).",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "jonsson2017"
+      ],
+      "date_added": "2026-12-31",
+      "falsifier": "Reanalysis of the trio data showing a substantially different paternal or maternal age slope.",
+      "notes": "Sequencing depth 35x. The paternal/maternal slope ratio is about 4.1:1, and 1.51/(1.51+0.37) = 80.3% of the age-dependent increment is attributed to fathers. This is the larger replication of the Kong et al. 2012 finding (CLM-164).",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-166",
+      "track": "A",
+      "claim": "About 80% of a child's germline de novo point mutations originate in the father's germline: Kong et al. 2012 found 55.4 paternal versus 14.2 maternal mutations in 5 phased trios, Jonsson et al. 2017 found a 1.51 versus 0.37 per-year paternal/maternal slope, and Porubsky et al. 2025 found 75-81% of all germline de novo mutations are paternal in a four-generation pedigree.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "kong2012",
+        "jonsson2017",
+        "porubsky2025"
+      ],
+      "date_added": "2026-12-31",
+      "falsifier": "Phased trio or sperm-sequencing data showing the paternal share is far from about 80%.",
+      "notes": "Direct sperm sequencing (Neville et al. 2025, CLM-170) is consistent with a strong paternal predominance. The exact figure varies with mutation class and paternal age; 75-81% is the range in the Porubsky pedigree.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-167",
+      "track": "A",
+      "claim": "The leading mechanistic explanation for the paternal age effect is the continuous mitotic division of spermatogonial stem cells: about 23 divisions per year from puberty, roughly 150 divisions by age 20 and 840 by age 50 (Goriely and Wilkie 2012; Goriely et al. 2013), whereas human oocytes complete about 22 mitotic divisions in utero and do not divide postnatally.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "goriely2012",
+        "goriely2013",
+        "wood2022"
+      ],
+      "date_added": "2026-12-31",
+      "falsifier": "Direct measurements showing spermatogonial division counts do not scale with age, or that non-replicative mechanisms account for most of the paternal age effect.",
+      "notes": "The division numbers are model-based estimates (about 30 divisions during embryogenesis, then about 23 per year; 150 + 10*23 = 380 at 30, 610 at 40). Kong 2012 and Jonsson 2017 attribute the age slope to repeated replication; Neville 2025 also reports two ageing-associated mutational signatures and positive selection. Reviews (Wood and Goriely 2022; Aitken 2024) argue DNA repair and oxidative mechanisms may also contribute, so the division count is a model, not a direct count.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-168",
+      "track": "A",
+      "claim": "Sequencing a 28-member, four-generation human pedigree (CEPH 1463) with five short- and long-read technologies (Porubsky et al., Nature 2025) estimated 98-206 de novo mutations per transmission (average 152), a strong paternal bias (75-81% of germline de novo mutations), a paternal age effect of +1.55 germline de novo SNVs per year (P = 0.013), and that 16% of de novo SNVs are postzygotic in origin with no paternal bias.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "porubsky2025"
+      ],
+      "date_added": "2026-12-31",
+      "falsifier": "Long-read pedigree analysis showing no paternal age effect or a much smaller paternal share.",
+      "notes": "Single family (28 members) with near-telomere-to-telomere assemblies. The 152 average includes 74.5 de novo SNVs, 7.4 non-tandem-repeat indels, 65.3 de novo indels or structural variants originating from tandem repeats, and 4.4 centromeric DNMs, plus 12.4 Y-chromosome events per generation in males. The higher SNV count than short-read trio studies (about 63-70) reflects previously inaccessible repeat-rich regions, not a contradiction.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-169",
+      "track": "A",
+      "claim": "High-fidelity duplex sequencing of paired sperm samples from 23 donors collected 10-33 years apart (Shoag et al., Nature Communications 2025) found that sperm mutation burden increased between the two samples in every individual, and that direct sperm sequencing produced cohort-wide mutation rates and spectra consistent with prior family-trio estimates (about 80% paternal origin; about 1.3-1.5 additional de novo mutations per paternal year from earlier trio studies).",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "shoag2025"
+      ],
+      "date_added": "2026-12-31",
+      "falsifier": "Failure of direct sperm-sequencing mutation rates to match trio-study estimates, or absence of mutation accumulation over time in individual donors.",
+      "notes": "First direct measurement of the male germline mutation rate in sperm at the individual level. Deep whole-genome sequencing of sequential samples from two individuals showed stable clonal mosaicism from embryonic/germline development, suggesting age did not substantially change spermatogonial stem-cell pool diversity in those individuals.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-170",
+      "track": "A",
+      "claim": "NanoSeq duplex sequencing of 81 bulk sperm samples from men aged 24-75 (Neville et al., Nature 2025) found linear accumulation of 1.67 mutations per year per haploid genome (95% CI 1.41-1.92), identified 40 genes under significant positive selection in the male germline (31 newly identified), and concluded that positive selection during spermatogenesis drives a 2-3-fold increased risk of known disease-causing mutations, with 3-5% of sperm from middle-aged to older individuals carrying a pathogenic mutation across the exome.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "neville2025",
+        "watson2025"
+      ],
+      "date_added": "2026-12-31",
+      "falsifier": "Independent sperm sequencing failing to find positive selection in the male germline or a mutation-accumulation slope inconsistent with 1.67 per year.",
+      "notes": "More than 35,000 germline coding mutations were detected by targeted and exome NanoSeq. The accompanying News & Views (Watson 2025) summarises that the proportion of sperm carrying a disease-causing mutation increases from about 2% at age 30 to up to 4.5% at age 70, driven by many small clones rather than a few dominant ones (99.4% of mutations were found in only a single sperm cell).",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-171",
+      "track": "A",
+      "claim": "Analysing 54,715 case trios, 6,065 control trios and population variation from 807,162 mostly healthy individuals, Seplyarskiy et al. (Nature 2025) identified 23 genes hypermutable at loss-of-function sites and 17 genes with hypermutable missense positions as candidate drivers of clonal expansions in spermatogonia (CES), estimated that CES increases the average mutation rate about 17-fold for LoF genes and about 500-fold for pooled gain-of-function sites in sperm, and noted that CES may produce false-positive disease associations.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "seplyarskiy2025"
+      ],
+      "date_added": "2026-12-31",
+      "falsifier": "Independent data showing these candidate genes are not clonally expanded in sperm or that the mutation-rate elevation is an artefact.",
+      "notes": "Companion paper to Neville et al. 2025 (CLM-170). CES was originally discovered through extreme recurrence of Apert syndrome-causing de novo mutations. Only 9 of 19 LoF CES driver candidates showed clear evidence of disease causality, suggesting some apparent gene-disease associations may be driven by germline selection.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-172",
+      "track": "A",
+      "claim": "Whole-genome sequencing of 24,030 individuals from 7,851 parent-offspring families (Qin et al., Nature Medicine 2026) identified 390,924 de novo SNVs and 28,032 de novo indels, estimated an average de novo mutation rate of 1.14 x 10^-8 per nucleotide per generation, found distinct paternal and maternal aging patterns with maternal de novo mutation accumulation accelerating at advanced ages, and reported procedure-specific ART associations (increased paternal de novo mutations with ICSI and maternal de novo mutations with ovarian stimulation).",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "qin2026"
+      ],
+      "date_added": "2026-12-31",
+      "falsifier": "Independent large cohort failing to find the reported paternal/maternal age patterns or ART procedure-specific effects.",
+      "notes": "Observational birth cohort. The study also reported that increased paternal de novo SNVs partially accounted for the association between advanced parental age and shorter gestational duration, and that in vitro embryo manipulation was associated with early postzygotic mosaic mutations (particularly C>A substitutions) linked to delayed neurocognitive development at 1 year. Causal interpretations are author claims from associations.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-173",
+      "track": "A",
+      "claim": "Combining trio whole-genome sequencing of 167 families with sperm NanoSeq profiling of 127 fathers, Neville et al. (Cell Genomics 2026) attributed the cohort-aggregated pathogenic de novo burden approximately 74% to other rare variants accumulating with paternal age, about 18% to known positively selected drivers, and about 8% to early mosaic variants (detected in 6 fathers at sperm VAFs of 0.7-14.8%).",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "neville2026xgen"
+      ],
+      "date_added": "2026-12-31",
+      "falsifier": "Larger family cohorts showing a substantially different decomposition of pathogenic de novo burden.",
+      "notes": "The authors report that transmitted de novo mutation burden, sperm mutation burden, spectra and selection landscape were indistinguishable from population reference cohorts; early mosaics create uncommon but clinically important high-recurrence-risk individuals. VAF = variant allele fraction.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-174",
+      "track": "A",
+      "claim": "Recurrent gain-of-function mutations causing achondroplasia (for example FGFR3 Gly380Arg) and other paternal-age-effect syndromes arise predominantly in the male germline and increase with paternal age through selfish spermatogonial selection, in which mutant spermatogonial stem cells gain a clonal advantage.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "goriely2012",
+        "goriely2013",
+        "jonsson2017"
+      ],
+      "date_added": "2026-12-31",
+      "falsifier": "Evidence that these recurrent mutations do not confer spermatogonial selection or show no paternal age effect.",
+      "notes": "Goriely and Wilkie (AJHG 2012) catalogue paternal age effect disorders including achondroplasia (FGFR3), Apert/Crouzon/Pfeiffer (FGFR2), Noonan (PTPN11), Costello (HRAS) and MEN2B (RET), with extreme paternal origin bias. Jonsson et al. 2017 provides the population-scale paternal age effect.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-175",
+      "track": "A",
+      "claim": "Observational epidemiology links advanced paternal age with modestly higher risks of autism and schizophrenia: a meta-analysis of 27 studies estimated that +10 years of paternal age was associated with about 21% higher autism risk (Wu et al., Acta Psychiatrica Scandinavica 2017), and a meta-analysis of schizophrenia studies gave relative risks rising from 1.06 (paternal age 30-34) and 1.13 (35-39) to 1.22 (40-44), 1.21 (45-49) and 1.66 (50 or older) versus 25-29 years (Miller et al., Schizophrenia Bulletin 2011).",
+      "grade": "C",
+      "status": "preliminary",
+      "sources": [
+        "wu2017",
+        "miller2011",
+        "torrey2009"
+      ],
+      "date_added": "2026-12-31",
+      "falsifier": "Within-family or sibling-comparison designs showing no association after controlling for shared familial liability.",
+      "notes": "Observational associations with modest effect sizes; residual confounding by parental psychiatric liability and delayed parenthood is possible (see CLM-176). Wu 2017 also reported an 18% higher autism risk per 10 years of maternal age. Miller 2011 found no difference between male and female offspring and also elevated risk below age 25. Torrey et al. 2009 (10 studies) found pooled odds ratios of 1.28 (35+), 1.38 (45+) and 2.22 (55+), with fathers aged 55+ accounting for only 0.6% of births.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-176",
+      "track": "A",
+      "claim": "Population-genetic models (Gratten et al., Nature Genetics 2016) concluded that paternal-age-related de novo mutations are unlikely to explain much of the increased psychiatric-disorder risk in children of older fathers, and that a weak correlation between age at first child and liability to psychiatric illness is a credible alternative explanation.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "gratten2016"
+      ],
+      "date_added": "2026-12-31",
+      "falsifier": "Epidemiological designs or mutation data showing that de novo mutations account for most of the paternal-age association with psychiatric illness.",
+      "notes": "This does not deny the paternal-age association; it disputes the mechanism. It is a modelling study based on empirical parameters (mutation rate, prevalence, heritability), not a direct measurement.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-177",
+      "track": "A",
+      "claim": "Using the Kong et al. 2012 parameters (63.2 de novo mutations per trio at mean paternal age 29.7; +2.01 per year), the predicted total de novo mutation count in a child is about 44 at paternal age 20, 72 at 34, 102 at 49 and 104 at 50; these are total (paternal plus maternal) mutations, not sperm-only. Using the 5-trio phased average (55.4 paternal mutations at about age 29.7) and the Jonsson 2017 paternal slope (1.51 per year) gives about 62 paternal mutations at 34 and 85 at 49.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "kong2012",
+        "jonsson2017"
+      ],
+      "date_added": "2026-12-31",
+      "falsifier": "Direct age-resolved measurements showing the linear extrapolation is substantially wrong at paternal ages 34-50.",
+      "notes": "Derived arithmetic, not a directly observed quantity. For a 15-year gap (34 to 49), the predicted increase is about 30 total de novo mutations using 2.01 per year, or about 28 using the combined Jonsson slope (1.51 + 0.37 = 1.88 per year), of which about 23 are paternal. Kong 2012 noted that 76 of 78 fathers were aged 18-40.5 and that an exponential model (paternal mutations doubling every 16.5 years) fits better than linear at older ages, so the age-49/50 values are extrapolations.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-178",
+      "track": "A",
+      "claim": "The extra de novo mutations that accumulate in sperm with advancing paternal age are, on balance, beneficial to the resulting child or to human adaptation.",
+      "grade": "D",
+      "status": "unverified",
+      "sources": [
+        "neville2025",
+        "seplyarskiy2025",
+        "goriely2012",
+        "deManuel2026"
+      ],
+      "date_added": "2026-12-31",
+      "falsifier": "Evidence that the paternal-age de novo mutation increment increases offspring fitness, or that beneficial mutations outweigh deleterious ones at the individual level.",
+      "notes": "Separates population-level evolution from individual outcome: de novo mutations are the raw material for selection, but most are neutral, a tiny fraction are advantageous, and a larger number are harmful (de Manuel et al. 2026). Direct sperm sequencing finds the age-related increment is accompanied by positive selection of pathogenic drivers (Neville 2025; Seplyarskiy 2025), and no primary evidence supports net individual benefit. This is an evolutionary rationalisation, not a demonstrated finding.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-179",
+      "track": "A",
+      "claim": "Most de novo mutations have no fitness effect, a tiny fraction are advantageous to the organism, and a larger number are harmful (de Manuel et al., PLoS Biology 2026).",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "deManuel2026",
+        "wood2022"
+      ],
+      "date_added": "2026-12-31",
+      "falsifier": "Quantitative data showing deleterious and beneficial de novo mutations are balanced or that the majority are strongly selected.",
+      "notes": "Review/essay on what sets germline and somatic mutation rates across animals; the essay argues natural selection shapes mutation rates. Provides the conceptual frame for CLM-178.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-180",
+      "track": "A",
+      "claim": "The ASRM Ethics Committee (2025) states that increasing paternal age is associated with declines in semen volume, sperm motility and sperm morphology, increases in sperm DNA fragmentation and de novo germline mutations, and may be linked with lower conception rates after intrauterine insemination and IVF, while noting there is no consensus on the exact definition of advanced reproductive age.",
+      "grade": "B",
+      "status": "verified",
+      "sources": [
+        "asrmEthicsPaternalAge2025"
+      ],
+      "date_added": "2026-12-31",
+      "falsifier": "Updated ASRM guidance reversing these statements.",
+      "notes": "The opinion also cites data suggesting advancing paternal age is not associated with embryo aneuploidy, and presents arguments for and against setting age limits; it does not endorse a specific paternal age cutoff. These are population-level averages, not an assessment of any individual sample.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": false,
+      "staleness": "unmonitored",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-181",
+      "track": "E",
+      "claim": "As of December 2026, US sperm banks cap donor age around 38-44: Fairfax Cryobank lists 18-39 years, California Cryobank lists 19-38 years, and Cryos International lists 18-44 years and requires donors to live or work within about one hour of its Orlando, FL, Raleigh, NC or Dallas, TX facilities (Cryos lists no Jacksonville location; California Cryobank does list a Jacksonville, FL location).",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "fairfaxDonorCategories",
+        "californiaCryobankDonor",
+        "cryosRequirements"
+      ],
+      "date_added": "2026-12-31",
+      "as_of": "2026-12-31",
+      "recheck_by": "2027-06-30",
+      "falsifier": "Published bank policy changes to different donor age limits or locations.",
+      "notes": "Checked 2026-12-31. Fairfax: applicants must be between 18-39 years of age. California Cryobank: age 19 to 38 years old; its locations list includes Jacksonville, FL. Cryos: donors must be 18-44 years old and live or work within one hour of Orlando, FL, Raleigh, NC or Dallas, TX. These are bank procurement policies, not biological thresholds (see CLM-180).",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-182",
+      "track": "E",
+      "claim": "Cryos International advertises compensation of up to $90 per approved donation: $35 paid on the day of donation, $30 added when the donation is approved, and $25 banked per approved donation after a batch of 10 approved donations and six-month quarantine testing, totalling up to $720 per month when donating twice a week for four weeks. California Cryobank advertises up to $2,400 per month based on donating the maximum of 3 times per week yielding its average number of vials per donation.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "cryosPay",
+        "californiaCryobankDonor"
+      ],
+      "date_added": "2026-12-31",
+      "as_of": "2026-12-31",
+      "recheck_by": "2027-06-30",
+      "falsifier": "Revised published bank compensation policies.",
+      "notes": "Both figures are from the banks' own pages, checked 2026-12-31. Third-party 2026 compilations (for example donatemysperm.com, paidspermdonor.com) list roughly $90-$300 per approved donation across major US banks (Cryos up to $90; Fairfax about $100-$125; California Cryobank average about $200, up to $300); those are secondary compilations. Compensation is for time and inconvenience, is taxable, and is reported on 1099 forms above the IRS threshold.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-183",
+      "track": "E",
+      "claim": "ASRM's gamete and embryo donation guidance (Fertil Steril 2024;122:799-813, an update of the 2021 document) states that a sperm donor should be of legal adult age in their state, ideally 21 years or older, and 'should ideally be young enough that the risks to offspring associated with increased paternal age, such as autism, are minimized'. ASRM's 2025 Ethics Committee opinion on advancing paternal and maternal age notes there is no consensus regarding the exact definition of advanced reproductive age and presents arguments for and against age limits.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "asrmGameteDonation2024",
+        "asrmEthicsPaternalAge2025"
+      ],
+      "date_added": "2026-12-31",
+      "as_of": "2026-12-31",
+      "recheck_by": "2027-06-30",
+      "falsifier": "Revised ASRM guidance reversing these statements.",
+      "notes": "The 2024 guidance is hosted at a URL whose slug says '2021'; the page title is 'Gamete and embryo donation guidance (2024)' and it states that it replaces the document titled 'Recommendations for gamete and embryo donation' last published in 2013. ASRM does not set a hard donor age limit; the age language is advisory.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-184",
+      "track": "E",
+      "claim": "Florida Statutes section 742.14 (2025) provides that the donor of any egg, sperm or preembryo, other than the commissioning couple or a father who has executed a preplanned adoption agreement under section 63.213, 'shall relinquish all maternal or paternal rights and obligations with respect to the donation or the resulting children', and permits only reasonable compensation directly related to the donation.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "flStat742_14"
+      ],
+      "date_added": "2026-12-31",
+      "as_of": "2026-12-31",
+      "recheck_by": "2027-06-30",
+      "falsifier": "Legislative amendment or judicial invalidation of the provision.",
+      "notes": "Full text: 'The donor of any egg, sperm, or preembryo, other than the commissioning couple or a father who has executed a preplanned adoption agreement under s. 63.213, shall relinquish all maternal or paternal rights and obligations with respect to the donation or the resulting children. Only reasonable compensation directly related to the donation of eggs, sperm, and preembryos shall be permitted.' This is statutory text, not legal advice.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
+      "days_overdue": 0
+    },
+    {
+      "id": "CLM-185",
+      "track": "E",
+      "claim": "On December 30, 2025, the Supreme Court of Florida (Brito v. Salas and Rivera v. Salas, Nos. SC2024-1184 and SC2024-1190) held that section 742.14's donor-relinquishment provision applies only when conception occurs through assisted reproductive technology involving laboratory handling, and therefore a man whose sperm is used for at-home artificial insemination does not automatically relinquish all paternal rights and obligations; the court quashed the Second District's contrary decision.",
+      "grade": "A",
+      "status": "verified",
+      "sources": [
+        "flSupCt2025Brito",
+        "flStat742_14"
+      ],
+      "date_added": "2026-12-31",
+      "as_of": "2026-12-31",
+      "recheck_by": "2027-06-30",
+      "falsifier": "A later Florida Supreme Court decision or legislative amendment reversing this interpretation.",
+      "notes": "The certified question was answered in the negative. The opinion does not itself decide paternity or support obligations; it holds only that section 742.14 does not automatically extinguish the sperm provider's rights in at-home insemination. Majority opinion by Grosshans, J., with a dissent. Legal information only, not legal advice.",
+      "tiers": [
+        "unclassified"
+      ],
+      "tier_label": "UNCLASSIFIED",
+      "sponsor_only": false,
+      "stale": false,
+      "has_recheck_window": true,
+      "staleness": "scheduled",
       "days_overdue": 0
     }
   ],

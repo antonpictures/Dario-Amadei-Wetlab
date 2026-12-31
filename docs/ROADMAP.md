@@ -28,6 +28,17 @@ interventions, no vector construction, no dosing protocols.
 - [x] Track A: "Where is the backup copy of the epigenome?" — evidence,
       candidate storage sites, post-mitotic OSK clue, falsifiable tests
       (2026-12-26; 10 graded claims CLM-140–149; CLM-044 still D/unverified)
+- [x] Track A: Immortal jellyfish video-description mining — Cell 2026
+      reverse-development mechanism, MPTR 30-year fibroblast clocks, PNAS
+      2022 dispute; 13 graded claims CLM-151–163 (2026-12-27; 0 new
+      misconduct cases)
+- [x] Track A/E: Paternal age, sperm donation and germline mutation load —
+      Kong 2012 and Jónsson 2017 trio anchors, older-person sperm NanoSeq
+      positive selection (Neville/Seplyarskiy 2025), sequential sperm
+      sampling (Shoag 2025), four-generation pedigree (Porubsky 2025),
+      ASRM guidance, US sperm-bank age/pay policies and the Florida
+      at-home-insemination ruling; 22 graded claims CLM-164–185 (2026-12-31;
+      0 new misconduct cases)
 
 ## Phase 2 — Track C: contamination & transparency (Q1 2027)
 
